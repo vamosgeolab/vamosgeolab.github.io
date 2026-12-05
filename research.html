@@ -5,30 +5,15 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Research | VAMOS Group</title>
   <link rel="stylesheet" href="style.css">
-  <link rel="stylesheet" href="header.css">
   <link rel="stylesheet" href="research.css">
+  <link rel="stylesheet" href="components/layout.css">
+  <script defer src="components/layout.js"></script>
 </head>
 
 <body>
 
 <!-- ================ Header ================ -->
-<header>
-  <div class="header-container">
-    <div class="header-title-row">
-      <img src="images/logo_up.png" class="logo">
-      <h1>Vegetation And environMent remOte Sensing</h1>
-    </div>
-    <h1 class="vamos-line"><strong>VAMOS</strong></h1>
-<nav>
-<a href="index.html">Home</a>
-<a href="research.html"class="active">Research</a>
-<a href="students.html">Students</a>
-<a href="publications.html">Publications</a>
-<a href="tools.html">Tools</a>
-<a href="contact.html">Join us</a>
-</nav>
-  </div>
-</header>
+<site-header></site-header>
 
 <main class="research-main">
 
@@ -156,8 +141,8 @@
     <button class="carousel-button prev" data-carousel-button="prev">‹</button>
     
     <div class="slides" data-slides>
-      <img src="images/research/LiDAR_overview.png" class="slide" data-active>
-      <img src="images/research/LiDAR_LAD.png" class="slide">
+      <img src="images/research/LiDAR_LAD.png" class="slide" data-active>
+      <img src="images/research/HuashuTrees.jpg" class="slide">
       <img src="images/research/LiDAR_LAD2.png" class="slide">
       <img src="images/research/LiDAR_vertical_gap.png" class="slide">
       <img src="images/research/LiDAR_DART_GEDI.png" class="slide">
@@ -254,10 +239,7 @@
 
 </main>
 
-<footer>
-  <img src="images/logo.jpg" class="footer-logo">
-  <br>© 2025 VAMOS Group | Nanjing Normal University
-</footer>
+<site-footer></site-footer>
 
 </body>
 </html>

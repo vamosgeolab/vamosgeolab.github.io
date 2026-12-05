@@ -160,35 +160,9 @@ ul {
     }
 
 /* ==============================
-    Footer
-    ============================== */
-footer {
-    background-color: #004d40;
-    color: white;
-    text-align: center;
-    padding: 20px 0;
-    margin-top: 10px;
-}
-
-    footer .footer-logo {
-        width: 55px;
-        height: 55px;
-        border-radius: 50%;
-        vertical-align: middle;
-        margin-right: 12px;
-        object-fit: cover;
-        border: 2px solid #ffffffcc;
-        box-shadow: 0 0 6px rgba(255, 255, 255, 0.25);
-    }
-
-/* ==============================
     Responsive
     ============================== */
 @media (max-width: 900px) {
-    header h1 {
-        font-size: 1.8rem;
-        margin-left: 0;
-    }
 
     .faculty-section {
         flex-wrap: wrap;
@@ -199,20 +173,9 @@ footer {
         width: 90%;
         margin-bottom: 10px;
     }
-
-    header .logo {
-        position: static;
-        display: block;
-        margin: 0 auto 10px auto;
-        height: 90px;
-    }
 }
 
-@media (max-width: 768px) {
-    nav a {
-        font-size: 1rem;
-    }
-}
+
 
 .profile-title,
 .section-title {
@@ -258,7 +221,3 @@ footer {
 }
 
 
-/* 如果希望方形但略微圆角（更现代） */
-.logo{
-    border-radius: 6px !important;
-}

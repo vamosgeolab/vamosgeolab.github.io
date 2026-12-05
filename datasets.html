@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Datasets | VAMOS</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="components/layout.css">
+    <script defer src="components/layout.js"></script>
+    <style>
+        .dataset-intro { margin-bottom: 15px; }
+        .dataset-intro p { color: #555; }
+        .dataset-list { display: grid; gap: 20px; }
+        .dataset-card {
+            display: grid;
+            grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+            align-items: center;
+            gap: 24px;
+            padding: 24px;
+            background: #fff;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0,0,0,.08);
+        }
+        .dataset-card img {
+            display: block;
+            width: 100%;
+            height: auto;
+            border-radius: 8px;
+            object-fit: contain;
+        }
+        .dataset-info { min-width: 0; }
+        .dataset-info h3 { color: #004d40; margin: 0 0 10px; }
+        .dataset-info p { line-height: 1.7; overflow-wrap: anywhere; }
+        .dataset-link {
+            display: inline-block;
+            margin-top: 12px;
+            color: #004d40;
+            font-weight: 600;
+            text-decoration: underline;
+        }
+        .dataset-empty { color: #555; padding: 24px; text-align: center; }
+        @media (max-width: 700px) {
+            .dataset-card { grid-template-columns: 1fr; gap: 16px; padding: 18px; }
+        }
+    </style>
+</head>
+<body>
+    <site-header></site-header>
+    <main>
+        <section class="dataset-intro">
+            <h2>Datasets</h2>
+            <p>Explore datasets developed by the VAMOS Group for vegetation and environmental remote sensing research.</p>
+        </section>
+        <section class="dataset-list" aria-label="Research datasets">
+
+<article class="dataset-card">
+
+    <img src="images/Datasets/HuashuTrees.jpg"
+         alt="HuashuTrees Dataset Overview"
+         loading="lazy">
+
+    <div class="dataset-info">
+
+        <h3>1. HuashuTrees: A Multi-Temporal and Multi-Species
+            Semantically Annotated Terrestrial Laser Scanning
+            Point Cloud Dataset (2025)</h3>
+
+        <p>
+            HuashuTrees is a semantically annotated terrestrial
+            laser scanning (TLS) point cloud dataset covering
+            multiple tree species and acquisition periods.
+            The dataset supports research on tree structural
+            characterization, point cloud semantic segmentation,
+            and multi-temporal vegetation monitoring.
+        </p>
+
+        <p>
+            <strong>Contact:</strong> Jing Liu
+            (<a href="mailto:jingliugeo@njnu.edu.cn">
+                jingliugeo@njnu.edu.cn
+            </a>)
+        </p>
+
+        <p><strong>Data Download:</strong></p>
+
+        <a class="dataset-link"
+           href="https://www.geodata.cn/main/face_science_detail?typeName=face_science&amp;guid=151323798580567"
+           target="_blank" rel="noopener noreferrer">
+            1. National Earth System Science Data Center
+        </a>
+
+        <br>
+
+        <a class="dataset-link"
+           href="https://zenodo.org/records/19621699"
+           target="_blank" rel="noopener noreferrer">
+            2. Zenodo
+        </a>
+
+    </div>
+
+</article>
+<article class="dataset-card">
+
+
+<div class="dataset-images">
+
+    <img src="images/Datasets/Seasonal Multi-Angular.jpg"
+         alt="Wheat Canopy Reflectance and SIF Dataset"
+         loading="lazy">
+
+    <img src="images/Datasets/Seasonal Multi-Angular2.png"
+         alt="Solar geometry and angular sampling"
+         loading="lazy">
+
+</div>
+    <div class="dataset-info">
+
+        <h3>2. Seasonal Multi-Angular Hourly Observations of
+            Spectral Reflectance and Solar-Induced Chlorophyll
+            Fluorescence in a Wheat Canopy (2026)</h3>
+
+        <p>
+            This dataset provides seasonal, multi-angular, and hourly
+            observations of canopy hyperspectral reflectance and
+            solar-induced chlorophyll fluorescence (SIF) in winter wheat.
+            Field measurements were conducted at the Gucheng Ecological
+            and Agrometeorological Experimental Station from March 12
+            to June 17, 2025, covering the entire growth period from
+            spring green-up to maturity and senescence.
+        </p>
+
+        <p>
+            Measurements were collected using an automated AutoSIF
+            multi-angular observation system, together with supplementary
+            measurements of leaf area index (LAI), leaf chlorophyll
+            content (LCC), plant height, and mean leaf inclination angle.
+            The dataset supports multi-angular remote sensing validation,
+            canopy radiative transfer model evaluation, and retrieval
+            of vegetation structural, biochemical, and physiological
+            parameters.
+        </p>
+
+        <p>
+            <strong>Contact:</strong> Prof. Peiqi Yang
+        </p>
+
+        <p><strong>Data Download:</strong></p>
+
+        <a class="dataset-link"
+           href="https://www.nesdc.org.cn/sdo/detail?id=6aeaf02f7e281726cbd2b435&amp;subjectCode=1361&amp;menuId=team"
+           target="_blank" rel="noopener noreferrer">
+            National Ecosystem Science Data Center (NESDC)
+        </a>
+
+        <p><strong>Related Publication:</strong></p>
+
+        <p>
+            Yang, P., Zhang, R., Han, D. et al. (2026).
+            Seasonal Multi-Angular Hourly Observations of Spectral
+            Reflectance and Solar-Induced Chlorophyll Fluorescence
+            in a Wheat Canopy. <em>Scientific Data.</em>
+        </p>
+
+        <a class="dataset-link"
+           href="https://doi.org/10.1038/s41597-026-08012-6"
+           target="_blank" rel="noopener noreferrer">
+            View Publication
+        </a>
+
+    </div>
+
+</article>
+
+        </section>
+    </main>
+    <site-footer></site-footer>
+</body>
+</html>

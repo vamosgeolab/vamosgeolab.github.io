@@ -1,0 +1,1 @@
+Extract this ZIP into your original website root (where index.html is located), replacing matching files. Keep all existing images, PDFs and other resources. The old header.css is obsolete and may be removed.

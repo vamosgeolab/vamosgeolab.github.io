@@ -6,17 +6,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   
   <link rel="stylesheet" href="../style.css">
-  <link rel="stylesheet" href="../header.css">
-  
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
 
   <style>
-    /* === INTERNAL STYLE FIX: Ensures VAMOS is white, overriding any default H1 style === */
-    header .vamos-line,
-    header .vamos-line strong {
-      color: white;
-    }
-    /* ================================================================================= */
+    
 
     /* === Internal Styles for Profile Body Content === */
     body {
@@ -114,29 +107,13 @@
 }
 
   </style>
+  <link rel="stylesheet" href="../components/layout.css">
+  <script defer src="../components/layout.js"></script>
 </head>
 
 <body>
 
-  <header>
-    <div class="header-container">
-      <div class="header-title-row">
-        <img src="../images/logo_up.png" alt="Group Logo" class="logo">
-        <h1>Vegetation And environMent remOte Sensing</h1>
-      </div>
-      
-      <h1 class="vamos-line"><strong>VAMOS</strong></h1>
-      
-<nav>
-<a href="../index.html">Home</a>
-<a href="../research.html">Research</a>
-<a href="../students.html">Students</a>
-<a href="../publications.html">Publications</a>
-<a href="../tools.html">Tools</a>
-<a href="../contact.html">Join us</a>
-</nav>
-    </div>
-  </header>
+  <site-header></site-header>
   <main>
 
     <div style="text-align:center;">
@@ -144,14 +121,14 @@
     </div>
   
     <section>
-      <h2 class="section-title">Jing Liu, Assoc. Prof</h2>
+      <h2 class="section-title">Jing Liu,Professor</h2>
 
 <div style="font-weight:700;">
   <a href="mailto:jingliugeo@njnu.edu.cn" style="color:#004d40; text-decoration:none;">jingliugeo@njnu.edu.cn</a>
 </div>
 
       
-      <p>Jing Liu is an associate professor and master’s supervisor whose work focuses on quantitative remote sensing. She is a recipient of the Jiangsu Dual-Innovation Doctor Program. Liu is actively engaged in the academic community, serving on several professional committees, including the LiDAR Committee and Digital Ecology Committee of the International Society for Digital Earth, the Low-Altitude Development and Utilization Committee of the Chinese Society for Geodesy, Photogrammetry and Remote Sensing, the Resource Mapping Committee of the China Society of Natural Resources, the Women Scientists Committee of the China Association of Remote Sensing Applications, and the Joint Committee of Remote Sensing and Environment Programs of Jiangsu–Hong Kong–Macau Universities. She also serves as a youth editorial board member of Plant Phenomics. In addition, Liu is an active reviewer for leading international journals such as Remote Sensing of Environment, ISPRS Journal of Photogrammetry and Remote Sensing, IEEE Transactions on Geoscience and Remote Sensing, and Agricultural and Forest Meteorology.</p>
+      <p>Jing Liu is a professor and master’s supervisor whose work focuses on quantitative remote sensing. She is a recipient of the Jiangsu Dual-Innovation Doctor Program. Liu is actively engaged in the academic community, serving on several professional committees, including the LiDAR Committee and Digital Ecology Committee of the International Society for Digital Earth, the Low-Altitude Development and Utilization Committee of the Chinese Society for Geodesy, Photogrammetry and Remote Sensing, the Resource Mapping Committee of the China Society of Natural Resources, the Women Scientists Committee of the China Association of Remote Sensing Applications, and the Joint Committee of Remote Sensing and Environment Programs of Jiangsu–Hong Kong–Macau Universities. She also serves as a youth editorial board member of Plant Phenomics. In addition, Liu is an active reviewer for leading international journals such as Remote Sensing of Environment, ISPRS Journal of Photogrammetry and Remote Sensing, IEEE Transactions on Geoscience and Remote Sensing, and Agricultural and Forest Meteorology.</p>
     </section>   
 
 
@@ -187,6 +164,14 @@
 
     <div class="pub-item">
       <strong>1.</strong>
+      Han, D.,<strong>Liu, J.*</strong>, & Yang, P.* (2026). 
+      Retrieving vertical profiles of forest fAPAR by integrating airborne optical reflectance and LiDAR data.
+      <em>Remote Sensing of Environment</em>, 344, 115535.
+      <a href="https://doi.org/10.1016/j.rse.2026.115535" target="_blank" style="text-decoration: none;">[DOI]</a>
+    </div>
+
+    <div class="pub-item">
+      <strong>2.</strong>
       <strong>Liu, J.*</strong>, Skidmore, A.K., Heurich, M., Wang, T.* (2017).
       Significant effect of topographic normalization of airborne LiDAR data on the retrieval of plant area index profile in mountainous forests.
       <em>ISPRS Journal of Photogrammetry and Remote Sensing</em>, 132, 77-87.
@@ -194,7 +179,7 @@
     </div>
 
     <div class="pub-item">
-      <strong>2.</strong>
+      <strong>3.</strong>
       <strong>Liu, J.*</strong>, Skidmore, A.K., Jones, S., Wang, T., Heurich, M., Zhu, X., Shi, Y. (2018).
       Large off-nadir scan angle of airborne LiDAR can severely affect the estimates of forest structure metrics.
       <em>ISPRS Journal of Photogrammetry and Remote Sensing</em>, 136, 13-25.
@@ -202,7 +187,7 @@
     </div>
 
     <div class="pub-item">
-      <strong>3.</strong>
+      <strong>4.</strong>
       <strong>Liu, J.*</strong>, Wang, T., Skidmore, A.K., Jones, S., Heurich, M., Beudert, B., Premier, J. (2019).
       Comparison of terrestrial LiDAR and digital hemispherical photography for estimating leaf angle distribution in European broadleaf beech forests.
       <em>ISPRS Journal of Photogrammetry and Remote Sensing</em>, 158, 76-89.
@@ -210,7 +195,7 @@
     </div>
 
     <div class="pub-item">
-      <strong>4.</strong>
+      <strong>5.</strong>
       <strong>Liu, J.*</strong>, Skidmore, A.K., Wang, T., Zhu, X., Premier, J., Heurich, M., Beudert, B., Jones, S. (2019).
       Variation of leaf angle distribution quantified by terrestrial LiDAR in natural European beech forest.
       <em>ISPRS Journal of Photogrammetry and Remote Sensing</em>, 148, 208-220.
@@ -218,7 +203,7 @@
     </div>
 
     <div class="pub-item">
-      <strong>5.</strong>
+      <strong>6.</strong>
       <strong>Liu, J.*</strong>, Li, L., Akerblom, M., Wang, T., Skidmore, A., Zhu, X., & Heurich, M. (2021).
       Comparative Evaluation of Algorithms for Leaf Area Index Estimation from Digital Hemispherical Photography through Virtual Forests.
       <em>Remote Sensing</em>, 13(16), 3325.
@@ -226,7 +211,7 @@
     </div>
 
     <div class="pub-item">
-      <strong>6.</strong>
+      <strong>7.</strong>
       Wang, Z., <strong>Liu, J.*</strong>, Sheng, Y. & Yang, X. (2024).
       Intercomparison of the DART model and GEDI simulator for simulating GEDI waveforms in forests.
       <em>International Journal of Applied Earth Observation and Geoinformation</em>, 134, 104148.
@@ -234,7 +219,7 @@
     </div>
 
     <div class="pub-item">
-      <strong>7.</strong>
+      <strong>8.</strong>
       <strong>Liu, J.*</strong>, Wang, J. & Li, L.* (2024).
       Vectorized solar photovoltaic installation dataset across China in 2015 and 2020.
       <em>Scientific Data</em>, 11, 1446.
@@ -242,7 +227,7 @@
     </div>
 
     <div class="pub-item">
-      <strong>8.</strong>
+      <strong>9.</strong>
       Han, D., <strong>Liu, J.*</strong>, Xu, S., Yin, T., Liu, S., Zhang, R., & Yang, P. (2026).
       Estimation of canopy fAPAR using optical reflectance and airborne LiDAR data.
       <em>Remote Sensing of Environment</em>, 332, 115065.
@@ -611,10 +596,6 @@
 
   </main>
 
-  <footer>
-    <img src="../images/logo.jpg" alt="Group Logo" class="footer-logo">
-    <br>
-    © 2025 VAMOS Group | Nanjing Normal University
-  </footer>
+  <site-footer></site-footer>
   </body>
 </html>
