@@ -47,6 +47,11 @@ site-header:empty { min-height: 209px; background: #004d40; }
     margin: 0;
     padding: 0;
 }
+.site-header .motto {
+    font: italic 1.1rem/1.5 Georgia, serif;
+    color: #d5eee6;
+    margin: 2px 0 6px;
+}
 .site-header .vamos-line {
     color: #fff;
     font-size: 32px;

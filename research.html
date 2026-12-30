@@ -4,10 +4,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Research | VAMOS GeoLab · Nanjing Normal University</title>
-  <meta name="description" content="Explore our work on radiative transfer, solar-induced fluorescence, LiDAR and ecosystem responses to environmental change.">
+  <meta name="description" content="Explore radiative transfer theory, vegetation process modelling and remote sensing methods for tracking ecosystem change and disturbance.">
   <link rel="canonical" href="https://vamosgeolab.github.io/research.html">
   <meta property="og:title" content="Research | VAMOS GeoLab · Nanjing Normal University">
-  <meta property="og:description" content="Explore our work on radiative transfer, solar-induced fluorescence, LiDAR and ecosystem responses to environmental change.">
+  <meta property="og:description" content="Explore radiative transfer theory, vegetation process modelling and remote sensing methods for tracking ecosystem change and disturbance.">
   <meta property="og:url" content="https://vamosgeolab.github.io/research.html">
   <meta property="og:type" content="website">
   <meta property="og:image" content="https://vamosgeolab.github.io/images/research/banner2.png">
@@ -28,17 +28,16 @@
 <!-- ================= Banner ================= -->
 <section class="research-hero">
   <img src="images/research/banner2.png" alt="Research Banner">
-  <div class="hero-text">
-    Quantitative Remote Sensing • Radiative Transfer • Vegetation Structure • Ecosystem Function
-  </div>
+  <div class="hero-text">From radiative transfer to ecosystem change</div>
 </section>
+<p class="research-intro">What can we learn about an ecosystem from the light a sensor records? Radiative transfer theory tells us how vegetation shapes the signal. We study which properties we can retrieve from that signal and use them to trace changes in vegetation structure, physiology, water use and carbon uptake over time.</p>
 
-<!-- ================= Section 1 ================= -->
-<section class="research-block">
+<section id="modelling" class="research-block">
+  <div class="research-gallery">
 <div class="research-img">
   <div class="carousel" data-carousel>
     <button class="carousel-button prev" data-carousel-button="prev" aria-label="Previous figure">‹</button>
-    
+
     <div class="slides" data-slides>
       <img src="images/research/RT_SCOPE2.png" class="slide" alt="SCOPE 2.0" loading="lazy" data-active>
       <img src="images/research/RT_unified4stream.png" class="slide" alt="Unified four-stream radiative transfer" loading="lazy">
@@ -52,27 +51,16 @@
     <div class="carousel-dots" aria-hidden="true"></div>
   </div>
 </div>
-
+  </div>
   <div class="research-text">
-    <h2>1. Radiative Transfer & Quantitative Remote Sensing</h2>
-    <p>
-      We develop physically based models to understand how electromagnetic radiation is scattered,
-      absorbed, and emitted by vegetation canopies. Our research integrates optical, thermal infrared,
-      and fluorescence radiative transfer to bridge leaf-, canopy-, and landscape-scale observations.
-    </p>
-
-    <ul>
-      <li>Optical–thermal–fluorescence radiative transfer (BSM, Unified four-stream, SPART)</li>
-      <li>Spectral invariants & recollision probability theory (linking KM and p theories)</li>
-      <li>Coupling radiative transfer and biochemical processes (SCOPE2.0, mSCOPE)</li>
-      <li>Model inversion for land surface properties (temporal autocorrelation in retrievals)</li>
-    </ul>
-
+    <h2>1. Radiative Transfer Theory and Vegetation Process Modelling</h2>
+    <p>We study how the arrangement of leaves and branches controls the scattering and absorption of radiation. We ask which vegetation properties a sensor can constrain independently and when different combinations of properties produce indistinguishable signals.</p>
+    <p>We develop models that couple radiative transfer with photosynthesis, transpiration and energy exchange. By simulating how these processes interact over time, we connect a satellite observation at a single instant to the daily and seasonal dynamics of vegetation.</p>
     <div class="rep-box">
-      <strong>Representative Works:</strong><br>
+      <strong>Representative Works</strong><br>
       • Yang et al., <em>RSE,</em> 2020 – SPART model<br>
       • Yang, van der Tol and Verhoef, <em>RS,</em> 2020 – Unified four-stream<br>
-      • Yang et al., <em>RSE,</em> 2025 – KM–p theory <br>
+      • Yang et al., <em>RSE,</em> 2025 – KM–p theory<br>
       • Yang et al., <em>RSE,</em> 2017 – mSCOPE model<br>
       • Yang et al., <em>GMD,</em> 2021 – SCOPE 2.0 model<br>
       • Yang et al., <em>RSE,</em> 2021 – Time series retrievals<br>
@@ -80,12 +68,12 @@
   </div>
 </section>
 
-<!-- ================= Section 2 ================= -->
-<section class="research-block reverse">
+<section id="methods" class="research-block reverse">
+  <div class="research-gallery">
 <div class="research-img">
   <div class="carousel" data-carousel>
     <button class="carousel-button prev" data-carousel-button="prev" aria-label="Previous figure">‹</button>
-    
+
     <div class="slides" data-slides>
       <img src="images/research/RSP_spectrum.png" class="slide" alt="Vegetation reflectance spectrum" loading="lazy" data-active>
       <img src="images/research/RSP_PRI_soil.png" class="slide" alt="Soil effects on PRI" loading="lazy">
@@ -100,41 +88,10 @@
     <div class="carousel-dots" aria-hidden="true"></div>
   </div>
 </div>
-
-  <div class="research-text">
-    <h2>2. Vegetation Physiology, SIF & PRI</h2>
-    <p>
-      We study vegetation physiological signals derived from solar-induced chlorophyll fluorescence (SIF)
-      and photochemical reflectance index (PRI). Our work links energy partitioning and
-      structural effects to strengthen the physiological basis of remote sensing indicators.
-    </p>
-
-   <ul>
-      <li>Linking far-red SIF with NIR reflectance and developing reflectance-based methods for decoupling SIF signals （R2F, saR2F, FCVI）</li>
-      <li>PRI structural effects and downscaling methods (saPRI)</li>
-      <li>Separation of the direct reflection of soil from canopy spectral reflectance (RBB, TBB, LAB)</li>
-      <li>Leaf and canopy energy partioning and heat wave</li>
-    </ul>
-
-    <div class="rep-box">
-      <strong>Representative Works:</strong><br>
-      • Yang and van der Tol, <em>RSE,</em> 2018 – Reflectance-to-fluorescence (R2F methods)<br>
-      • Yang et al., <em>RSE,</em> 2020 – FCVI, fluorescence correction vegetation index<br>
-      • Yang, <em>RSE,</em> 2022 – decoupling PRI <br>
-      • Yang, <em>RSE,</em> 2024 – saPRI, soil-adjusted PRI<br>
-      • Yang et al., <em>RSE,</em> 2025 – saR2F, soil-adjusted R2F methods<br>
-      • Yang et al., <em>RSE,</em> 2025 – Soil correction methods (RBB,TBB,LAB)
-    </div>
-  </div>
-</section>
-
-
-<!-- ================= Section 3 ================= -->
-<section class="research-block">
 <div class="research-img">
   <div class="carousel" data-carousel>
     <button class="carousel-button prev" data-carousel-button="prev" aria-label="Previous figure">‹</button>
-    
+
     <div class="slides" data-slides>
       <img src="images/research/LiDAR_LAD.png" class="slide" alt="LiDAR leaf area density" loading="lazy" data-active>
       <img src="images/research/HuashuTrees.jpg" class="slide" alt="Trees at Huashu" loading="lazy">
@@ -148,37 +105,33 @@
     <div class="carousel-dots" aria-hidden="true"></div>
   </div>
 </div>
-
+  </div>
   <div class="research-text">
-    <h2>3. 3D Vegetation Structure & LiDAR</h2>
-    <p>
-      We reconstruct fine-scale 3D vegetation structure from terrestrial, airborne, and UAV LiDAR.
-      Our research quantifies canopy architecture, leaf angle distribution, and vertical leaf area
-      profiles, supporting accurate radiative transfer and ecosystem modeling.
-    </p>
-
-    <ul>
-      <li>Terrestrial & UAV LiDAR 3D reconstruction</li>
-      <li>LAI and leaf angle distribution quantified by terrestrial LiDAR</li>
-      <li>GEDI waveform analysis (natural vs. plantation forests)</li>
-    </ul>
-
+    <h2>2. Remote Sensing Methods for Vegetation Structure, Physiology and Function</h2>
+    <p>A change in the signal measured above a canopy can reflect a shift in leaf arrangement, a change in photosynthesis, or both. We combine solar-induced chlorophyll fluorescence (SIF), reflectance and light detection and ranging (LiDAR) with spectra and imagery from multiple sensors to separate these effects.</p>
+    <p>We use the complementary information in these observations to reconstruct three-dimensional canopy structure, retrieve leaf biochemical traits, diagnose photosynthetic activity and estimate carbon and water fluxes.</p>
     <div class="rep-box">
-      <strong>Representative Works:</strong><br>
+      <strong>Representative Works</strong><br>
+      • Yang and van der Tol, <em>RSE,</em> 2018 – Reflectance-to-fluorescence (R2F methods)<br>
+      • Yang et al., <em>RSE,</em> 2020 – FCVI, fluorescence correction vegetation index<br>
+      • Yang, <em>RSE,</em> 2022 – decoupling PRI<br>
+      • Yang, <em>RSE,</em> 2024 – saPRI, soil-adjusted PRI<br>
+      • Yang et al., <em>RSE,</em> 2025 – saR2F, soil-adjusted R2F methods<br>
+      • Yang et al., <em>RSE,</em> 2025 – Soil correction methods (RBB,TBB,LAB)<br>
       • Han, Liu & Yang, <em>RSE,</em> 2026 – LiDAR+reflectance for forest fPAR<br>
-      • Liu et al., <em>ISPRS,</em> 2019 – Leaf angle distribution from Tereestrial LiDAR<br>
-      • Liu et al., <em>ISPRS,</em> 2018 – Estimates of forest structure metrics from Tereestrial LiDAR<br>
-      • Wang & Liu et al., <em>JAG,</em> 2024 – DART model and GEDI simulator for simulating GEDI waveforms in forests
+      • Liu et al., <em>ISPRS,</em> 2019 – Leaf angle distribution from terrestrial LiDAR<br>
+      • Liu et al., <em>ISPRS,</em> 2018 – Estimates of forest structure metrics from terrestrial LiDAR<br>
+      • Wang & Liu et al., <em>JAG,</em> 2024 – DART model and GEDI simulator for simulating GEDI waveforms in forests<br>
     </div>
   </div>
 </section>
 
-<!-- ================= Section 4 ================= -->
-<section class="research-block reverse">
+<section id="ecosystems" class="research-block">
+  <div class="research-gallery">
 <div class="research-img">
   <div class="carousel" data-carousel>
     <button class="carousel-button prev" data-carousel-button="prev" aria-label="Previous figure">‹</button>
-    
+
     <div class="slides" data-slides>
       <img src="images/research/app_Top_SOS.png" class="slide" alt="Start of season" loading="lazy" data-active>
       <img src="images/research/app_SIFGPP.png" class="slide" alt="Fluorescence and gross primary productivity" loading="lazy">
@@ -192,28 +145,17 @@
     <div class="carousel-dots" aria-hidden="true"></div>
   </div>
 </div>
-
+  </div>
   <div class="research-text">
-    <h2>4. Ecosystem Applications & Global Environmental Change</h2>
-    <p>
-      We apply remote sensing and eco-hydrological modeling to analyze vegetation responses to
-      climate extremes, drought, urban heat stress, and long-term environmental change across
-      multiple ecosystems.
-    </p>
-
-    <ul>
-      <li>Vegetation phenology under climate warming (structural and functional)</li>
-      <li>Urban vegetation cooling & nature-based solutions</li>
-      <li>Cropland photosynthesis, GPP modeling & drought monitoring</li>
-      <li>Carbon–water cycle and ecosystem resilience</li>
-    </ul>
-
+    <h2>3. Remote Sensing of Ecosystem Change and Disturbance</h2>
+    <p>We combine long time series of remote sensing observations with process models to investigate how climate shapes the timing of leaf emergence and senescence. We track how ecosystems respond to water stress, wildfire and extreme weather, and how quickly they recover.</p>
+    <p>In forests, we examine long-term changes in gross primary productivity (GPP), the carbon plants take up through photosynthesis. We also investigate how and why the strength of the forest carbon sink changes over time.</p>
     <div class="rep-box">
-      <strong>Representative Works:</strong><br>
+      <strong>Representative Works</strong><br>
       • Li et al., <em>RSE,</em> 2023 –  Urban vegetation greening and browning<br>
       • Shi & Yang, <em>CEE,</em> 2025 – Optimal temperature, onset shifts and warming climate<br>
       • Shi & Yang, <em>AFM,</em> 2025 – Opposite effects of temp. and precip. on onset in Africa<br>
-      • Yang et al., <em>AFM,</em> 2023 – Drivers of the SIF-GPP relationship
+      • Yang et al., <em>AFM,</em> 2023 – Drivers of the SIF-GPP relationship<br>
     </div>
   </div>
 </section>

@@ -26,6 +26,7 @@
               <h1>Vegetation And environMent remOte Sensing</h1>
             </div>
             <div class="vamos-line">VAMOS</div>
+            <div class="motto">From Photons to Ecosystems</div>
             <nav aria-label="Main navigation">
               ${links.map(([path, label]) => `<a href="${url(path)}"${path === active ? ' class="active" aria-current="' + (page === path ? 'page' : 'location') + '"' : ''}>${label}</a>`).join("")}
             </nav>

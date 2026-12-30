@@ -150,3 +150,13 @@
 .carousel-dots .dot.active {
   background: #004d40;
 }
+
+.research-intro { margin: 0 auto 24px; max-width: 95%; }
+.research-gallery {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 20px;
+  width: min(380px, 100%);
+  flex-shrink: 0;
+}
+.research-block { scroll-margin-top: 16px; }
