@@ -7,7 +7,7 @@
 - `student.html`：个人详情模板。
 - `components/students.js` / `components/students.css`：列表及个人详情渲染、样式。
 - 原有 54 条个人页面链接会自动跳转到新模板，ID 保持不变。
-- 原来未在学生列表中展示的旧版重复页及 bp 备份页不改动。
+- 旧版重复页及 bp 页面已改为跳转。新增或移除学生后运行 python3 scripts/sitemap.py。学生数组须保持合法 JSON 格式。
 
 ## 新增学生
 

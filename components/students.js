@@ -107,6 +107,19 @@
             return;
         }
         document.title = student.name + " | VAMOS";
+        const url = "https://vamosgeolab.github.io/" + href(student);
+        const canonical = document.createElement("link");
+        canonical.rel = "canonical";
+        canonical.href = url;
+        const description = document.createElement("meta");
+        description.name = "description";
+        description.content = [student.name, "VAMOS GeoLab", student.title, student.research].filter(Boolean).join(" · ");
+        const schema = document.createElement("script");
+        schema.type = "application/ld+json";
+        schema.textContent = JSON.stringify({
+            "@context": "https://schema.org", "@type": "Person", name: student.name, url
+        });
+        document.head.append(canonical, description, schema);
         back.href = "students.html?category=" + encodeURIComponent(categoryOf(student));
         main.append(back);
         const card = el("div", "student-container");

@@ -37,7 +37,7 @@
     connectedCallback() {
       this.innerHTML = `
         <footer class="site-footer">
-          <img src="${url("images/logo.jpg")}" alt="Group Logo" class="footer-logo">
+          <img src="${url("images/logo.webp")}" alt="Group Logo" class="footer-logo">
           <div>© 2025 VAMOS Group | Nanjing Normal University</div>
           <img class="visitor-badge" src="https://visitor-badge.laobi.icu/badge?page_id=vamosgeolab.vamosgeolab" alt="Visitor Count">
         </footer>`;

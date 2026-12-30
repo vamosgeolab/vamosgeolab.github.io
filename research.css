@@ -47,12 +47,14 @@
   flex-direction: row-reverse;
 }
 
-.research-img img {
-  width: 380px;
-  height: 230px;
-  object-fit: cover;
-  border-radius: 10px;
-  border: 2px solid #e6e6e6;
+.research-img {
+  width: min(380px, 100%);
+  flex-shrink: 0;
+}
+
+.research-text {
+  min-width: 0;
+  overflow-wrap: anywhere;
 }
 
 .research-text h2 {
@@ -77,20 +79,17 @@
 
 /* Responsive */
 @media (max-width: 850px) {
-  .research-block {
+  .research-block, .research-block.reverse {
     flex-direction: column;
     text-align: center;
   }
 
-  .research-img img {
-    width: 100%;
-  }
 }
-/* ===== Carousel container ===== */
 .carousel {
   position: relative;
-  width: 380px;         /* 你要多大就设多大 */
-  height: 330px;        /* 图片会自动适配 */
+  width: 100%;
+  aspect-ratio: 380 / 330;
+  box-sizing: border-box;
   overflow: hidden;
   border-radius: 10px;
   border: 2px solid #e6e6e6;
@@ -98,14 +97,13 @@
 }
 
 .carousel .slides {
-  display: flex;
-  transition: transform 0.5s ease;
+  height: calc(100% - 20px);
 }
 
 .carousel .slide {
   width: 100%;          /* 自适应宽度 */
   height: 100%;         /* 自适应高度 */
-  object-fit: cover;    /* 核心，不变形、自适应裁剪 */
+  object-fit: contain;
   flex-shrink: 0;
   display: none;
 }

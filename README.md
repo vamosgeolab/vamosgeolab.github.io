@@ -24,10 +24,22 @@
 
 成员页面按目录层级将引用改为 `../components/` 或 `../../components/`。
 公共组件自动根据自身脚本路径生成导航和图片地址，因此不用手动调整组件内部路径。
-成员详情页高亮 Students，Presentations 高亮 Publications。
+成员详情页高亮 Students，原 Presentations 地址跳转到 Publications。
 访问计数器沿用原首页的 URL，所有页面统一展示；版权保留原有 2025 年。
 需要修改菜单或版权只编辑 layout.js；修改外观只编辑 layout.css。
 
-部署：将整个站点（包含 components 目录）上传到 GitHub Pages 原仓库即可。
 组件依赖浏览器启用 JavaScript。可直接打开 HTML，也可以使用本地静态服务器。
-原有成员介绍、文献、图片及 PDF 保留；旧备份页面中原有正文链接未逐一修复。
+历史成员页面跳转到现行教师或学生主页。旧版内容可以从 Git 历史查阅。
+
+## 论文更新
+
+站点仍可直接静态访问。以下维护脚本从仓库根目录运行，只依赖 Python 3 标准库。
+
+1. 在 data/publications.json 增改条目。year 为整数，authors 保留完整署名和星号，highlight 列出需加粗的原文片段，避免仅凭同名缩写推断团队身份。title 包含结束标点，journal 为期刊名，details 包含卷页和前导标点。doi 填写不带网址前缀的 DOI。无 DOI 时可填 HTTPS 格式的 url，或省略链接。
+2. 运行 `python3 scripts/publications.py` 生成静态列表，按年份倒序分组计数，同一年保留数据顺序。不要手改 publications.html 中两个 bibliography 注释之间的部分。
+3. 运行 `python3 scripts/publications.py publications_list/google_citations_peiqiyang.csv` 比较标题。此命令只输出待核对条目，标题差异也可能导致匹配失败。核实后再录入。
+4. Presentations 暂停展示。data/presentations.json 仅归档标题和文件路径，旧地址跳转至论文页。恢复前核对报告与文件的对应关系，尤其第 5 项。保留 PDF 直链不提供访问控制。
+
+## 搜索索引
+
+新增页面或变更成员后运行 `python3 scripts/sitemap.py`。脚本读取根目录和 members/ 第一层页面的绝对 canonical 地址及 data/students.js 中的 JSON 数组。旧跳转地址不加入站点地图。未经明确要求不发布。

@@ -673,7 +673,7 @@ window.VAMOS_STUDENTS = [
     "category": "master",
     "enrollmentYear": "2025",
     "graduationYear": "",
-    "photo": "images/team/Master Students/cui_xuan.jpg",
+    "photo": "images/team/Master Students/cui_xuan.webp",
     "research": "Vegetation Remote Sensing",
     "title": "M.Sc. Candidate · Nanjing Normal University",
     "details": [
@@ -709,7 +709,7 @@ window.VAMOS_STUDENTS = [
     "category": "master",
     "enrollmentYear": "2025",
     "graduationYear": "",
-    "photo": "images/team/Master Students/cao_zini.jpg",
+    "photo": "images/team/Master Students/cao_zini.webp",
     "research": "Vegetation Remote Sensing",
     "title": "Master's Candidate · Nanjing Normal University (School of Geography)",
     "details": [
@@ -813,10 +813,10 @@ window.VAMOS_STUDENTS = [
     "category": "master",
     "enrollmentYear": "2025",
     "graduationYear": "",
-    "photo": "images/team/Master Students/zhang_mengling2.jpg",
+    "photo": "images/team/Master Students/zhang_mengling2.webp",
     "research": "Vegetation Remote Sensing",
     "title": "Master's Student · Nanjing Normal University",
-    "cardPhoto": "images/team/Master Students/zhang_mengling1.jpg",
+    "cardPhoto": "images/team/Master Students/zhang_mengling1.webp",
     "details": [
       {
         "label": "Email",
