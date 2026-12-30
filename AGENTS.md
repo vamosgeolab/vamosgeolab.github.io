@@ -14,7 +14,7 @@
 | --- | --- |
 | 公共页眉、导航和页脚 | components/layout.js 注册 site-header 和 site-footer，按脚本路径解析站点根目录。components/layout.css 控制公共外观。新页按目录深度引入这两个文件，脚本加 defer。学生详情和 members/ 高亮 Students，旧报告地址跳转 Publications。 |
 | 首页和教师 | index.html 包含团队简介、教师卡片和研究重点。教师详情在 members/ 根层的独立 HTML 中，更新时同步核对首页和个人页。 |
-| 研究 | research.html 和 research.css 管理三个方向（建模、方法、生态系统应用），第二方向保留生理和结构两组轮播，同步核对 index.html 与 contact.html 的标题和锚点，图片在 images/research/。components/research.js 根据 slide 自动生成指示点。保留唯一初始 data-active 和空的 carousel-dots 容器。 |
+| 研究 | research.html 和 research.css 管理三个方向（建模、方法、生态系统应用），第二方向在 Research 页拆分为 2.1 结构和 2.2 生理两个独立板块，各有轮播和代表作，保留 #methods、#structure 和 #physiology，同步核对 index.html 与 contact.html 的标题和锚点，图片在 images/research/。components/research.js 根据 slide 自动生成指示点。保留唯一初始 data-active 和空的 carousel-dots 容器。 |
 | 学生 | students.html 展示分类，student.html?id=成员ID 展示详情。两个模板均先加载 data/students.js，再加载 components/students.js，专用样式在 components/students.css。 |
 | 论文和报告 | 修改 data/publications.json 后运行 python3 scripts/publications.py，并一并交付生成的 publications.html。详见 README.md。报告暂不展示，保留 data/presentations.json 和 ppt/，未经要求不恢复入口。 |
 | 工具、数据、招募 | tools.html、datasets.html、contact.html 分别维护工具入口、数据集和 Join us。核对外部地址、联系人及背景图片。 |
