@@ -8,7 +8,14 @@
     ],
     "title": "Photon recollision probability in canopy radiative transfer: point-wise, scattering-order, and effective formulations.",
     "journal": "Remote Sensing of Environment",
-    "details": ", 350, 115806."
+    "details": ", 350, 115806.",
+    "doi": "10.1016/j.rse.2026.115806",
+    "faculty": [
+      "yang_peiqi"
+    ],
+    "leading": [
+      "yang_peiqi"
+    ]
   },
   {
     "year": 2027,
@@ -18,7 +25,11 @@
     ],
     "title": "A comparative evaluation of methods for estimating the escape probability of red and far-red solar-induced chlorophyll fluorescence from canopy to leaf scale across different crop types.",
     "journal": "Remote Sensing of Environment",
-    "details": ", 350, 115804."
+    "details": ", 350, 115804.",
+    "doi": "10.1016/j.rse.2026.115804",
+    "faculty": [
+      "yang_peiqi"
+    ]
   },
   {
     "year": 2026,
@@ -30,7 +41,13 @@
     ],
     "title": "A LandTrendr-Prophet method for seamless urban land surface temperature reconstruction considering land cover change.",
     "journal": "International Journal of Applied Earth Observation and Geoinformation",
-    "details": ", 155, 105716."
+    "details": ", 155, 105716.",
+    "doi": "10.1016/j.jag.2026.105716",
+    "faculty": [
+      "yang_peiqi",
+      "liu_jing",
+      "li_long"
+    ]
   },
   {
     "year": 2026,
@@ -41,7 +58,11 @@
     ],
     "title": "Multi-scale insights into the diurnal dynamics of far-red solar-induced chlorophyll fluorescence emission efficiency in an evergreen needle forest.",
     "journal": "Agricultural and Forest Meteorology",
-    "details": ", 389, 111440."
+    "details": ", 389, 111440.",
+    "doi": "10.1016/j.agrformet.2026.111440",
+    "faculty": [
+      "yang_peiqi"
+    ]
   },
   {
     "year": 2026,
@@ -53,7 +74,16 @@
     ],
     "title": "Retrieving vertical profiles of forest fAPAR by integrating airborne optical reflectance and LiDAR data.",
     "journal": "Remote Sensing of Environment",
-    "details": ", 344, 115535."
+    "details": ", 344, 115535.",
+    "doi": "10.1016/j.rse.2026.115535",
+    "faculty": [
+      "yang_peiqi",
+      "liu_jing"
+    ],
+    "selected": {
+      "liu_jing": 1
+    },
+    "research": "fapar"
   },
   {
     "year": 2026,
@@ -64,7 +94,15 @@
     "doi": "10.1080/10095020.2026.2694226",
     "title": "Accuracy assessment of open DTM and DSM products in urban environments.",
     "journal": "Geo-spatial Information Science",
-    "details": ", 1–21."
+    "details": ", 1–21.",
+    "faculty": [
+      "yang_peiqi",
+      "liu_jing",
+      "li_long"
+    ],
+    "leading": [
+      "liu_jing"
+    ]
   },
   {
     "year": 2026,
@@ -75,7 +113,11 @@
     ],
     "title": "cscMTCI: A soil and structure corrected MERIS terrestrial chlorophyll index for improving leaf chlorophyll content estimation.",
     "journal": "Remote Sensing of Environment",
-    "details": ", 345, 115582."
+    "details": ", 345, 115582.",
+    "doi": "10.1016/j.rse.2026.115582",
+    "faculty": [
+      "yang_peiqi"
+    ]
   },
   {
     "year": 2026,
@@ -86,7 +128,15 @@
     "doi": "10.1038/s41597-026-08012-6",
     "title": "Seasonal Multi-Angular Hourly Observations of Spectral Reflectance and Solar-Induced Chlorophyll Fluorescence in a Wheat Canopy.",
     "journal": "Scientific Data",
-    "details": "."
+    "details": ".",
+    "faculty": [
+      "yang_peiqi",
+      "liu_jing",
+      "li_long"
+    ],
+    "leading": [
+      "yang_peiqi"
+    ]
   },
   {
     "year": 2026,
@@ -97,7 +147,12 @@
     "doi": "10.1038/s41597-026-08199-8",
     "title": "A TLS point cloud dataset with detailed annotations for leaf-on and leaf-off seasons across multiple tree species - HuashuTrees.",
     "journal": "Scientific Data",
-    "details": ", 13, 1840."
+    "details": ", 13, 1840.",
+    "faculty": [
+      "yang_peiqi",
+      "liu_jing",
+      "li_long"
+    ]
   },
   {
     "year": 2026,
@@ -107,7 +162,11 @@
     ],
     "title": "Divergent sensitivity of red and far-red Fraunhofer line fluorescence in-filling to water stress dynamics in almond orchards.",
     "journal": "Remote Sensing of Environment",
-    "details": ", 338, 115375."
+    "details": ", 338, 115375.",
+    "doi": "10.1016/j.rse.2026.115375",
+    "faculty": [
+      "yang_peiqi"
+    ]
   },
   {
     "year": 2026,
@@ -117,7 +176,11 @@
     ],
     "title": "The cmSCOPE-D model: A transmission-dynamics-enabled SCOPE adaptation to characterize vertically stratified heterogeneity of maize disease stress.",
     "journal": "Remote Sensing of Environment",
-    "details": ", 346, 115614."
+    "details": ", 346, 115614.",
+    "doi": "10.1016/j.rse.2026.115614",
+    "faculty": [
+      "yang_peiqi"
+    ]
   },
   {
     "year": 2026,
@@ -127,7 +190,11 @@
     ],
     "title": "Estimation of rice leaf angle distribution from geometric features in millimetric-resolution UAV RGB imagery acquired at 45° viewing angle.",
     "journal": "Remote Sensing of Environment",
-    "details": ", 347, 115697."
+    "details": ", 347, 115697.",
+    "doi": "10.1016/j.rse.2026.115697",
+    "faculty": [
+      "yang_peiqi"
+    ]
   },
   {
     "year": 2025,
@@ -140,7 +207,10 @@
     "doi": "10.3390/rs17040565",
     "title": "Integrating diurnal physiological and structural variations in SIF for enhanced daily drought detection in maize.",
     "journal": "Remote Sensing",
-    "details": ", 17(4), 565."
+    "details": ", 17(4), 565.",
+    "faculty": [
+      "yang_peiqi"
+    ]
   },
   {
     "year": 2025,
@@ -151,7 +221,10 @@
     "doi": "10.1016/j.rse.2024.114589",
     "title": "Improved generality of wheat green LAI models through mitigation of the effect of leaf chlorophyll content variation with red edge vegetation indices.",
     "journal": "Remote Sensing of Environment",
-    "details": ", 318, 114589."
+    "details": ", 318, 114589.",
+    "faculty": [
+      "yang_peiqi"
+    ]
   },
   {
     "year": 2025,
@@ -162,7 +235,14 @@
     "doi": "10.1016/j.rse.2025.114680",
     "title": "Linking Kubelka–Munk and recollision probability theories for radiative transfer simulations in turbid canopy.",
     "journal": "Remote Sensing of Environment",
-    "details": ", 321, 114680."
+    "details": ", 321, 114680.",
+    "faculty": [
+      "yang_peiqi"
+    ],
+    "leading": [
+      "yang_peiqi"
+    ],
+    "research": "km-p"
   },
   {
     "year": 2025,
@@ -176,7 +256,18 @@
     "doi": "10.1016/j.rse.2025.114998",
     "title": "Mitigating the black-soil problem in the reflectance-to-fluorescence (R2F) relationship: A soil-adjusted reflectance-based approach for downscaling SIF.",
     "journal": "Remote Sensing of Environment",
-    "details": ", 330, 114998."
+    "details": ", 330, 114998.",
+    "faculty": [
+      "yang_peiqi",
+      "liu_jing"
+    ],
+    "selected": {
+      "yang_peiqi": 5
+    },
+    "leading": [
+      "yang_peiqi"
+    ],
+    "research": "sar2f"
   },
   {
     "year": 2025,
@@ -188,7 +279,15 @@
     "doi": "10.1016/j.rse.2024.114500",
     "title": "Separation of the direct reflection of soil from canopy spectral reflectance.",
     "journal": "Remote Sensing of Environment",
-    "details": ", 316, 114500."
+    "details": ", 316, 114500.",
+    "faculty": [
+      "yang_peiqi",
+      "liu_jing"
+    ],
+    "leading": [
+      "yang_peiqi"
+    ],
+    "research": "soil"
   },
   {
     "year": 2025,
@@ -199,7 +298,10 @@
     "doi": "10.1016/j.jag.2025.104498",
     "title": "Enhanced NDVI prediction accuracy in complex geographic regions by integrating machine learning and climate data—a case study of Southwest basin.",
     "journal": "International Journal of Applied Earth Observation and Geoinformation",
-    "details": ", 139, 104498."
+    "details": ", 139, 104498.",
+    "faculty": [
+      "yang_peiqi"
+    ]
   },
   {
     "year": 2025,
@@ -214,7 +316,15 @@
     "doi": "10.1016/j.rse.2025.114762",
     "title": "The relationship between the ratio of far-red to red leaf SIF and leaf chlorophyll content: theoretical derivation and experimental validation.",
     "journal": "Remote Sensing of Environment",
-    "details": ", 324, 114762."
+    "details": ", 324, 114762.",
+    "faculty": [
+      "yang_peiqi",
+      "liu_jing",
+      "li_long"
+    ],
+    "leading": [
+      "yang_peiqi"
+    ]
   },
   {
     "year": 2025,
@@ -223,10 +333,17 @@
       "Shi, S.",
       "Yang, P.*"
     ],
-    "doi": "10.1016/j.agrformet.2024.110604",
+    "doi": "10.1016/j.agrformet.2025.110604",
     "title": "Opposite effects of temperature and precipitation on vegetation growth onset in Africa.",
     "journal": "Agricultural and Forest Meteorology",
-    "details": ", 371, 110604."
+    "details": ", 371, 110604.",
+    "faculty": [
+      "yang_peiqi"
+    ],
+    "leading": [
+      "yang_peiqi"
+    ],
+    "research": "africa"
   },
   {
     "year": 2025,
@@ -238,7 +355,13 @@
     "doi": "10.1016/j.agrformet.2025.110794",
     "title": "Using reflectance to reduce solar angle effects on the scattering of far-red solar-induced chlorophyll fluorescence to better track the diurnal dynamics of gross primary productivity.",
     "journal": "Agricultural and Forest Meteorology",
-    "details": ", 373, 110794."
+    "details": ", 373, 110794.",
+    "faculty": [
+      "yang_peiqi"
+    ],
+    "leading": [
+      "yang_peiqi"
+    ]
   },
   {
     "year": 2025,
@@ -250,7 +373,14 @@
     "doi": "10.1038/s43247-025-02186-4",
     "title": "Vegetation optimal temperature modulates global vegetation season onset shifts in response to warming climate.",
     "journal": "Communications Earth & Environment",
-    "details": ", 6(1), 203."
+    "details": ", 6(1), 203.",
+    "faculty": [
+      "yang_peiqi"
+    ],
+    "leading": [
+      "yang_peiqi"
+    ],
+    "research": "temperature"
   },
   {
     "year": 2025,
@@ -261,7 +391,13 @@
     "doi": "10.1111/nph.70379",
     "title": "Intercomparison of methods for estimating leaf inclination angle distribution with terrestrial lidar for broadleaf tree species.",
     "journal": "New Phytologist",
-    "details": "."
+    "details": ".",
+    "faculty": [
+      "liu_jing"
+    ],
+    "leading": [
+      "liu_jing"
+    ]
   },
   {
     "year": 2025,
@@ -272,7 +408,16 @@
     "doi": "10.1029/2024GL112711",
     "title": "Recent widespread deceleration of global surface urban heat islands unveiled by satellites.",
     "journal": "Geophysical Research Letters",
-    "details": ", 52, e2024GL112711."
+    "details": ", 52, e2024GL112711.",
+    "faculty": [
+      "li_long"
+    ],
+    "selected": {
+      "li_long": 1
+    },
+    "leading": [
+      "li_long"
+    ]
   },
   {
     "year": 2024,
@@ -283,7 +428,17 @@
     "doi": "10.1016/j.rse.2024.114250",
     "title": "Downscaling canopy photochemical reflectance index to leaf level by correcting for the soil effects.",
     "journal": "Remote Sensing of Environment",
-    "details": ", 311, 114250."
+    "details": ", 311, 114250.",
+    "faculty": [
+      "yang_peiqi"
+    ],
+    "selected": {
+      "yang_peiqi": 4
+    },
+    "leading": [
+      "yang_peiqi"
+    ],
+    "research": "sapri"
   },
   {
     "year": 2024,
@@ -295,7 +450,16 @@
     "doi": "10.1038/s41597-024-04356-z",
     "title": "Vectorized solar photovoltaic installation dataset across China in 2015 and 2020.",
     "journal": "Scientific Data",
-    "details": ", 11, 1446."
+    "details": ", 11, 1446.",
+    "faculty": [
+      "liu_jing"
+    ],
+    "selected": {
+      "liu_jing": 8
+    },
+    "leading": [
+      "liu_jing"
+    ]
   },
   {
     "year": 2024,
@@ -306,7 +470,17 @@
     "doi": "10.1016/j.jag.2024.104148",
     "title": "Intercomparison of the DART model and GEDI simulator for simulating GEDI waveforms in forests.",
     "journal": "International Journal of Applied Earth Observation and Geoinformation",
-    "details": ", 134, 104148."
+    "details": ", 134, 104148.",
+    "faculty": [
+      "liu_jing"
+    ],
+    "selected": {
+      "liu_jing": 7
+    },
+    "leading": [
+      "liu_jing"
+    ],
+    "research": "gedi"
   },
   {
     "year": 2024,
@@ -317,7 +491,14 @@
     "url": "https://ieeexplore.ieee.org/document/10652235",
     "title": "DE-Net: A Dual-Encoder Network for Local and Long-Distance Context Information Extraction in Semantic Segmentation of Large-Scale Scene Point Clouds.",
     "journal": "IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing",
-    "details": "."
+    "details": ".",
+    "doi": "10.1109/JSTARS.2024.3450708",
+    "faculty": [
+      "liu_jing"
+    ],
+    "leading": [
+      "liu_jing"
+    ]
   },
   {
     "year": 2024,
@@ -328,7 +509,13 @@
     "doi": "10.1016/j.jag.2024.104020",
     "title": "Multilevel intuitive attention neural network for airborne LiDAR point cloud semantic segmentation.",
     "journal": "International Journal of Applied Earth Observation and Geoinformation",
-    "details": ", 132, 104020."
+    "details": ", 132, 104020.",
+    "faculty": [
+      "liu_jing"
+    ],
+    "leading": [
+      "liu_jing"
+    ]
   },
   {
     "year": 2023,
@@ -340,7 +527,10 @@
     "doi": "10.3390/rs15174222",
     "title": "Combining chlorophyll fluorescence and vegetation reflectance indices to estimate non-photochemical quenching (NPQ) of rice at the leaf scale.",
     "journal": "Remote Sensing",
-    "details": ", 15(17), 4222."
+    "details": ", 15(17), 4222.",
+    "faculty": [
+      "yang_peiqi"
+    ]
   },
   {
     "year": 2023,
@@ -351,7 +541,10 @@
     "doi": "10.1016/j.rse.2022.113304",
     "title": "Retrieval of chlorophyll fluorescence from a large distance using oxygen absorption bands.",
     "journal": "Remote Sensing of Environment",
-    "details": ", 284, 113304."
+    "details": ", 284, 113304.",
+    "faculty": [
+      "yang_peiqi"
+    ]
   },
   {
     "year": 2023,
@@ -362,7 +555,14 @@
     "doi": "10.1016/j.agrformet.2023.109720",
     "title": "The roles of radiative, structural and physiological information of sun-induced chlorophyll fluorescence in predicting gross primary production of a corn crop at various temporal scales.",
     "journal": "Agricultural and Forest Meteorology",
-    "details": ", 342, 109720."
+    "details": ", 342, 109720.",
+    "faculty": [
+      "yang_peiqi"
+    ],
+    "leading": [
+      "yang_peiqi"
+    ],
+    "research": "sif-gpp"
   },
   {
     "year": 2023,
@@ -374,20 +574,34 @@
     "doi": "10.1016/j.heliyon.2023.e16413",
     "title": "Spatial-temporal dynamics of land surface phenology over Africa for the period of 1982–2015.",
     "journal": "Heliyon",
-    "details": ", 9(6)."
+    "details": ", 9(6).",
+    "faculty": [
+      "yang_peiqi"
+    ],
+    "leading": [
+      "yang_peiqi"
+    ]
   },
   {
     "year": 2023,
-    "authors": "Han, D., Liu, J.*, Zhang, R., et al.",
+    "authors": "Han, D., Liu, J.*, Zhang, R., Liu, Z., Guo, T., Jiang, H., Wang, J., Zhao, H., Ren, S., Yang, P.",
     "highlight": [
       "Han, D.",
       "Liu, J.*",
-      "Zhang, R."
+      "Zhang, R.",
+      "Yang, P."
     ],
     "doi": "10.3390/rs15235433",
     "title": "Evaluation of the SAIL radiative transfer model for simulating canopy reflectance of row crop canopies.",
     "journal": "Remote Sensing",
-    "details": ", 15(23), 5433."
+    "details": ", 15(23), 5433.",
+    "faculty": [
+      "yang_peiqi",
+      "liu_jing"
+    ],
+    "leading": [
+      "liu_jing"
+    ]
   },
   {
     "year": 2023,
@@ -398,7 +612,10 @@
     "doi": "10.1109/lgrs.2023.3300149",
     "title": "Diurnal pattern of sun-induced chlorophyll fluorescence as reliable indicators of crop water stress.",
     "journal": "IEEE Geoscience and Remote Sensing Letters",
-    "details": ", 20, 1–5."
+    "details": ", 20, 1–5.",
+    "faculty": [
+      "yang_peiqi"
+    ]
   },
   {
     "year": 2023,
@@ -409,7 +626,16 @@
     "doi": "10.1016/j.rse.2023.113650",
     "title": "Divergent urbanization-induced impacts on global surface urban heat island trends since 1980s.",
     "journal": "Remote Sensing of Environment",
-    "details": ", 295, 113650."
+    "details": ", 295, 113650.",
+    "faculty": [
+      "li_long"
+    ],
+    "selected": {
+      "li_long": 2
+    },
+    "leading": [
+      "li_long"
+    ]
   },
   {
     "year": 2023,
@@ -420,7 +646,17 @@
     "doi": "10.1016/j.rse.2023.113481",
     "title": "Competition between biogeochemical drivers and land-cover changes determines urban greening or browning.",
     "journal": "Remote Sensing of Environment",
-    "details": ", 287, 113481."
+    "details": ", 287, 113481.",
+    "faculty": [
+      "li_long"
+    ],
+    "selected": {
+      "li_long": 3
+    },
+    "leading": [
+      "li_long"
+    ],
+    "research": "urban"
   },
   {
     "year": 2022,
@@ -431,7 +667,14 @@
     "doi": "10.1016/j.rse.2022.113133",
     "title": "Exploring the interrelated effects of soil background, canopy structure and sun-observer geometry on canopy photochemical reflectance index.",
     "journal": "Remote Sensing of Environment",
-    "details": ", 279, 113133."
+    "details": ", 279, 113133.",
+    "faculty": [
+      "yang_peiqi"
+    ],
+    "leading": [
+      "yang_peiqi"
+    ],
+    "research": "pri"
   },
   {
     "year": 2022,
@@ -442,7 +685,10 @@
     "doi": "10.3390/rs14164010",
     "title": "Exploring the potential of SCOPE model for detection of leaf area index and sun-induced fluorescence of peatland canopy.",
     "journal": "Remote Sensing",
-    "details": ", 14(16), 4010."
+    "details": ", 14(16), 4010.",
+    "faculty": [
+      "yang_peiqi"
+    ]
   },
   {
     "year": 2022,
@@ -455,10 +701,14 @@
     "doi": "10.3390/rs14205144",
     "title": "Evaluation of the methods for estimating leaf chlorophyll content with SPAD chlorophyll meters.",
     "journal": "Remote Sensing",
-    "details": ", 14(20), 5144."
+    "details": ", 14(20), 5144.",
+    "faculty": [
+      "yang_peiqi",
+      "liu_jing"
+    ]
   },
   {
-    "year": 2022,
+    "year": 2025,
     "authors": "雷秋佳，刘婧*，曹新运",
     "highlight": [
       "刘婧*"
@@ -466,7 +716,13 @@
     "doi": "10.13203/j.whugis20220421",
     "title": "利用机载LiDAR数据的开放DEM产品精度评估.",
     "journal": "武汉大学学报(信息科学版)",
-    "details": "."
+    "details": ", 50(1), 153–163.",
+    "faculty": [
+      "liu_jing"
+    ],
+    "leading": [
+      "liu_jing"
+    ]
   },
   {
     "year": 2022,
@@ -478,7 +734,13 @@
     "doi": "10.3390/rs14246296",
     "title": "Detecting Photovoltaic Installations in Diverse Landscapes Using Open Multi-Source Remote Sensing Data.",
     "journal": "Remote Sensing",
-    "details": ", 14(24), 6296."
+    "details": ", 14(24), 6296.",
+    "faculty": [
+      "liu_jing"
+    ],
+    "leading": [
+      "liu_jing"
+    ]
   },
   {
     "year": 2022,
@@ -489,7 +751,16 @@
     "doi": "10.1029/2021JD035598",
     "title": "Long‐Term and Fine‐Scale Surface Urban Heat Island Dynamics Revealed by Landsat Data Since the 1980s: A Comparison of Four Megacities in China.",
     "journal": "Journal of Geophysical Research: Atmospheres",
-    "details": ", 127, e2021JD035598."
+    "details": ", 127, e2021JD035598.",
+    "faculty": [
+      "li_long"
+    ],
+    "selected": {
+      "li_long": 4
+    },
+    "leading": [
+      "li_long"
+    ]
   },
   {
     "year": 2021,
@@ -500,7 +771,17 @@
     "doi": "10.5194/gmd-14-4697-2021",
     "title": "SCOPE 2.0: A model to simulate vegetated land surface fluxes and satellite signals.",
     "journal": "Geoscientific Model Development",
-    "details": ", 14(7), 4697–4712."
+    "details": ", 14(7), 4697–4712.",
+    "faculty": [
+      "yang_peiqi"
+    ],
+    "selected": {
+      "yang_peiqi": 3
+    },
+    "leading": [
+      "yang_peiqi"
+    ],
+    "research": "scope"
   },
   {
     "year": 2021,
@@ -511,7 +792,10 @@
     "doi": "10.1016/j.rse.2021.112564",
     "title": "Discrete anisotropic radiative transfer modelling of solar-induced chlorophyll fluorescence: Structural impacts in geometrically explicit vegetation canopies.",
     "journal": "Remote Sensing of Environment",
-    "details": ", 263, 112564."
+    "details": ", 263, 112564.",
+    "faculty": [
+      "yang_peiqi"
+    ]
   },
   {
     "year": 2021,
@@ -522,7 +806,14 @@
     "doi": "10.1016/j.rse.2021.112328",
     "title": "Improved retrieval of land surface biophysical variables from time series of Sentinel-3 OLCI TOA spectral observations by considering the temporal autocorrelation of surface and atmospheric properties.",
     "journal": "Remote Sensing of Environment",
-    "details": ", 256, 112328."
+    "details": ", 256, 112328.",
+    "faculty": [
+      "yang_peiqi"
+    ],
+    "leading": [
+      "yang_peiqi"
+    ],
+    "research": "time-series"
   },
   {
     "year": 2021,
@@ -533,7 +824,10 @@
     "doi": "10.1016/j.dib.2021.107600",
     "title": "Scaling photosynthetic function and CO₂ dynamics from leaf to canopy level for maize – dataset combining diurnal and seasonal measurements of vegetation fluorescence, reflectance and vegetation indices with canopy gross ecosystem productivity.",
     "journal": "Data in Brief",
-    "details": ", 39, 107600."
+    "details": ", 39, 107600.",
+    "faculty": [
+      "yang_peiqi"
+    ]
   },
   {
     "year": 2021,
@@ -544,7 +838,10 @@
     "doi": "10.3390/rs13061098",
     "title": "Google Earth Engine Sentinel-3 OLCI level-1 dataset deviates from the original data: Causes and consequences.",
     "journal": "Remote Sensing",
-    "details": ", 13(6), 1098."
+    "details": ", 13(6), 1098.",
+    "faculty": [
+      "yang_peiqi"
+    ]
   },
   {
     "year": 2021,
@@ -555,7 +852,10 @@
     "doi": "10.5194/gmd-14-1379-2021",
     "title": "Integrated modeling of canopy photosynthesis, fluorescence, and the transfer of energy, mass, and momentum in the soil–plant–atmosphere continuum (STEMMUS–SCOPE v1.0.0).",
     "journal": "Geoscientific Model Development",
-    "details": ", 14(3), 1379–1407."
+    "details": ", 14(3), 1379–1407.",
+    "faculty": [
+      "yang_peiqi"
+    ]
   },
   {
     "year": 2021,
@@ -566,7 +866,13 @@
     "doi": "10.5194/bg-18-441-2021",
     "title": "Unraveling the physical and physiological basis for the solar-induced chlorophyll fluorescence and photosynthesis relationship using continuous leaf and canopy measurements of a corn crop.",
     "journal": "Biogeosciences",
-    "details": ", EGU Abstract."
+    "details": ", EGU Abstract.",
+    "faculty": [
+      "yang_peiqi"
+    ],
+    "leading": [
+      "yang_peiqi"
+    ]
   },
   {
     "year": 2021,
@@ -577,7 +883,10 @@
     "doi": "10.1016/j.rse.2021.112609",
     "title": "Downscaling of far-red solar-induced chlorophyll fluorescence of different crops from canopy to leaf level using a diurnal data set acquired by the airborne imaging spectrometer HyPlant.",
     "journal": "Remote Sensing of Environment",
-    "details": ", 264, 112609."
+    "details": ", 264, 112609.",
+    "faculty": [
+      "yang_peiqi"
+    ]
   },
   {
     "year": 2021,
@@ -589,7 +898,16 @@
     "doi": "10.3390/rs13163325",
     "title": "Comparative Evaluation of Algorithms for Leaf Area Index Estimation from Digital Hemispherical Photography through Virtual Forests.",
     "journal": "Remote Sensing",
-    "details": ", 13(16), 3325."
+    "details": ", 13(16), 3325.",
+    "faculty": [
+      "liu_jing"
+    ],
+    "selected": {
+      "liu_jing": 6
+    },
+    "leading": [
+      "liu_jing"
+    ]
   },
   {
     "year": 2020,
@@ -600,7 +918,17 @@
     "doi": "10.1016/j.rse.2020.111676",
     "title": "Fluorescence Correction Vegetation Index (FCVI): A physically based reflectance index to separate physiological and non-physiological information in far-red sun-induced chlorophyll fluorescence.",
     "journal": "Remote Sensing of Environment",
-    "details": ", 240, 111676."
+    "details": ", 240, 111676.",
+    "faculty": [
+      "yang_peiqi"
+    ],
+    "selected": {
+      "yang_peiqi": 2
+    },
+    "leading": [
+      "yang_peiqi"
+    ],
+    "research": "fcvi"
   },
   {
     "year": 2020,
@@ -611,7 +939,14 @@
     "doi": "10.3390/rs12233914",
     "title": "Unified four-stream radiative transfer theory in the optical-thermal domain with consideration of fluorescence for multi-layer vegetation canopies.",
     "journal": "Remote Sensing",
-    "details": ", 12(23), 3914."
+    "details": ", 12(23), 3914.",
+    "faculty": [
+      "yang_peiqi"
+    ],
+    "leading": [
+      "yang_peiqi"
+    ],
+    "research": "four-stream"
   },
   {
     "year": 2020,
@@ -622,7 +957,10 @@
     "doi": "10.3390/rs12152346",
     "title": "Systematic orbital geometry-dependent variations in satellite solar-induced fluorescence (SIF) retrievals.",
     "journal": "Remote Sensing",
-    "details": ", 12(15), 2346."
+    "details": ", 12(15), 2346.",
+    "faculty": [
+      "yang_peiqi"
+    ]
   },
   {
     "year": 2020,
@@ -630,10 +968,13 @@
     "highlight": [
       "Yang, P."
     ],
-    "doi": "10.5194/gmd-14-1379-2021",
+    "doi": "10.5194/gmd-2020-85",
     "title": "Integrated modeling of photosynthesis and transfer of energy, mass and momentum in the soil-plant-atmosphere continuum system.",
-    "journal": "Geoscientific Model Development Discussions",
-    "details": ", 1–37."
+    "journal": "Geoscientific Model Development Discussions (preprint)",
+    "details": ", 1–37.",
+    "faculty": [
+      "yang_peiqi"
+    ]
   },
   {
     "year": 2020,
@@ -644,7 +985,10 @@
     "doi": "10.1016/j.rse.2020.111696",
     "title": "A voxel matching method for effective leaf area index estimation in temperate deciduous forests from leaf-on and leaf-off airborne LiDAR data.",
     "journal": "Remote Sensing of Environment",
-    "details": ", 240, 111696."
+    "details": ", 240, 111696.",
+    "faculty": [
+      "liu_jing"
+    ]
   },
   {
     "year": 2020,
@@ -655,7 +999,10 @@
     "doi": "10.1016/j.jag.2019.101986",
     "title": "Estimating aboveground biomass of the mangrove forests on northeast Hainan Island in China using an upscaling method from field plots, UAV-LiDAR data and Sentinel-2 imagery.",
     "journal": "International Journal of Applied Earth Observation and Geoinformation",
-    "details": ", 85, 101986."
+    "details": ", 85, 101986.",
+    "faculty": [
+      "liu_jing"
+    ]
   },
   {
     "year": 2020,
@@ -666,7 +1013,13 @@
     "doi": "10.1029/2019jd031968",
     "title": "Using Prophet Forecasting Model to Characterize the Temporal Variations of Historical and Future Surface Urban Heat Island in China.",
     "journal": "Journal of Geophysical Research: Atmospheres",
-    "details": ", 125, e2019JD031968."
+    "details": ", 125, e2019JD031968.",
+    "faculty": [
+      "li_long"
+    ],
+    "leading": [
+      "li_long"
+    ]
   },
   {
     "year": 2020,
@@ -677,7 +1030,13 @@
     "doi": "10.1016/j.jag.2020.102131",
     "title": "Spatially non-stationary effect of underlying driving factors on surface urban heat islands in global major cities.",
     "journal": "International Journal of Applied Earth Observation and Geoinformation",
-    "details": ", 90, 102131."
+    "details": ", 90, 102131.",
+    "faculty": [
+      "li_long"
+    ],
+    "leading": [
+      "li_long"
+    ]
   },
   {
     "year": 2020,
@@ -688,7 +1047,16 @@
     "doi": "10.1016/j.scs.2020.102282",
     "title": "Population exposure to extreme heat in China: Frequency, intensity, duration and temporal trends.",
     "journal": "Sustainable Cities and Society",
-    "details": ", 60, 102282."
+    "details": ", 60, 102282.",
+    "faculty": [
+      "li_long"
+    ],
+    "selected": {
+      "li_long": 5
+    },
+    "leading": [
+      "li_long"
+    ]
   },
   {
     "year": 2020,
@@ -699,7 +1067,13 @@
     "doi": "10.1016/j.jenvman.2020.110321",
     "title": "Effect of terrestrial vegetation growth on climate change in China.",
     "journal": "Journal of Environmental Management",
-    "details": ", 262, 110321."
+    "details": ", 262, 110321.",
+    "faculty": [
+      "li_long"
+    ],
+    "leading": [
+      "li_long"
+    ]
   },
   {
     "year": 2020,
@@ -710,7 +1084,13 @@
     "doi": "10.1016/j.ecolind.2020.106683",
     "title": "Relationship of surface urban heat island with air temperature and precipitation in global large cities.",
     "journal": "Ecological Indicators",
-    "details": ", 117, 106683."
+    "details": ", 117, 106683.",
+    "faculty": [
+      "li_long"
+    ],
+    "leading": [
+      "li_long"
+    ]
   },
   {
     "year": 2020,
@@ -721,7 +1101,13 @@
     "doi": "10.1080/01431161.2019.1650985",
     "title": "Spatial and dynamic perspectives on surface urban heat island and their relationships with vegetation activity in Beijing, China, based on Moderate Resolution Imaging Spectroradiometer data.",
     "journal": "International Journal of Remote Sensing",
-    "details": ", 41, 1–15."
+    "details": ", 41, 1–15.",
+    "faculty": [
+      "li_long"
+    ],
+    "leading": [
+      "li_long"
+    ]
   },
   {
     "year": 2019,
@@ -732,7 +1118,13 @@
     "doi": "10.1016/j.rse.2018.11.039",
     "title": "Using reflectance to explain vegetation biochemical and structural effects on sun-induced chlorophyll fluorescence.",
     "journal": "Remote Sensing of Environment",
-    "details": ", 231, 110996."
+    "details": ", 231, 110996.",
+    "faculty": [
+      "yang_peiqi"
+    ],
+    "leading": [
+      "yang_peiqi"
+    ]
   },
   {
     "year": 2019,
@@ -743,7 +1135,10 @@
     "doi": "10.1016/j.rse.2019.111292",
     "title": "The scattering and re-absorption of red and near-infrared chlorophyll fluorescence in the models Fluspect and SCOPE.",
     "journal": "Remote Sensing of Environment",
-    "details": ", 232, 111292."
+    "details": ", 232, 111292.",
+    "faculty": [
+      "yang_peiqi"
+    ]
   },
   {
     "year": 2019,
@@ -754,17 +1149,26 @@
     "doi": "10.3390/rs11212562",
     "title": "Nitrogen and phosphorus effect on sun-induced fluorescence and gross primary productivity in Mediterranean grassland.",
     "journal": "Remote Sensing",
-    "details": ", 11(21), 2562."
+    "details": ", 11(21), 2562.",
+    "faculty": [
+      "yang_peiqi"
+    ]
   },
   {
-    "year": 2019,
+    "year": 2018,
     "authors": "Yang, P.",
     "highlight": [
       "Yang, P."
     ],
     "doi": "10.3990/1.9789036545914",
     "title": "Interpretation of Sun-Induced Chlorophyll Fluorescence for Remote Sensing of Photosynthesis.",
-    "details": " PhD Thesis, University of Twente."
+    "details": " PhD Thesis, University of Twente.",
+    "faculty": [
+      "yang_peiqi"
+    ],
+    "leading": [
+      "yang_peiqi"
+    ]
   },
   {
     "year": 2019,
@@ -775,7 +1179,16 @@
     "doi": "10.1016/j.isprsjprs.2019.09.015",
     "title": "Comparison of terrestrial LiDAR and digital hemispherical photography for estimating leaf angle distribution in European broadleaf beech forests.",
     "journal": "ISPRS Journal of Photogrammetry and Remote Sensing",
-    "details": ", 158, 76–89."
+    "details": ", 158, 76–89.",
+    "faculty": [
+      "liu_jing"
+    ],
+    "selected": {
+      "liu_jing": 4
+    },
+    "leading": [
+      "liu_jing"
+    ]
   },
   {
     "year": 2019,
@@ -786,7 +1199,17 @@
     "doi": "10.1016/j.isprsjprs.2019.01.005",
     "title": "Variation of leaf angle distribution quantified by terrestrial LiDAR in natural European beech forest.",
     "journal": "ISPRS Journal of Photogrammetry and Remote Sensing",
-    "details": ", 148, 208–220."
+    "details": ", 148, 208–220.",
+    "faculty": [
+      "liu_jing"
+    ],
+    "selected": {
+      "liu_jing": 5
+    },
+    "leading": [
+      "liu_jing"
+    ],
+    "research": "leaf-angle"
   },
   {
     "year": 2019,
@@ -797,7 +1220,13 @@
     "doi": "10.3390/rs11010102",
     "title": "Satellite-based spatiotemporal trends of canopy urban heat islands and associated drivers in China’s 32 major cities.",
     "journal": "Remote Sensing",
-    "details": ", 11(1), 102."
+    "details": ", 11(1), 102.",
+    "faculty": [
+      "li_long"
+    ],
+    "leading": [
+      "li_long"
+    ]
   },
   {
     "year": 2019,
@@ -808,7 +1237,13 @@
     "doi": "10.1016/j.scitotenv.2018.08.233",
     "title": "Satellite-based regional warming hiatus in China and its implication.",
     "journal": "Science of the Total Environment",
-    "details": ", 648, 1394–1402."
+    "details": ", 648, 1394–1402.",
+    "faculty": [
+      "li_long"
+    ],
+    "leading": [
+      "li_long"
+    ]
   },
   {
     "year": 2019,
@@ -819,7 +1254,13 @@
     "doi": "10.1016/j.asr.2018.12.039",
     "title": "Estimating monthly average temperature by remote sensing in China.",
     "journal": "Advances in Space Research",
-    "details": ", 63, 2345–2357."
+    "details": ", 63, 2345–2357.",
+    "faculty": [
+      "li_long"
+    ],
+    "leading": [
+      "li_long"
+    ]
   },
   {
     "year": 2019,
@@ -830,7 +1271,13 @@
     "doi": "10.1109/jstars.2019.2915646",
     "title": "Regional economic activity derived from MODIS data: A comparison with DMSP/OLS and NPP/VIIRS nighttime light data.",
     "journal": "IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing",
-    "details": ", 12, 3067–3077."
+    "details": ", 12, 3067–3077.",
+    "faculty": [
+      "li_long"
+    ],
+    "leading": [
+      "li_long"
+    ]
   },
   {
     "year": 2018,
@@ -838,10 +1285,16 @@
     "highlight": [
       "Yang, P."
     ],
-    "doi": "10.1109/IGARSS.2018.8518779",
+    "doi": "10.1109/IGARSS.2018.8517742",
     "title": "A spectral invariant approach to modelling radiative transfer of sun-induced chlorophyll fluorescence.",
     "journal": "IGARSS 2018 - IEEE International Geoscience and Remote Sensing Symposium",
-    "details": ", 1711–1714."
+    "details": ", 1711–1714.",
+    "faculty": [
+      "yang_peiqi"
+    ],
+    "leading": [
+      "yang_peiqi"
+    ]
   },
   {
     "year": 2018,
@@ -849,10 +1302,13 @@
     "highlight": [
       "Yang, P."
     ],
-    "doi": "10.1109/IGARSS.2018.8518882",
+    "doi": "10.1109/IGARSS.2018.8517517",
     "title": "Modeling reflectance, fluorescence and photosynthesis: development of the SCOPE model.",
     "journal": "IGARSS 2018 - IEEE International Geoscience and Remote Sensing Symposium",
-    "details": ", 5968–5971."
+    "details": ", 5968–5971.",
+    "faculty": [
+      "yang_peiqi"
+    ]
   },
   {
     "year": 2018,
@@ -861,9 +1317,12 @@
       "Yang, P."
     ],
     "doi": "10.1016/j.rse.2018.05.013",
-    "title": "Exploring continuous time series of vegetation hyperspectral reflectance and solar-induced fluorescence through radiative transfer model inversion.",
-    "journal": "EGU General Assembly Conference Abstracts",
-    "details": ", 14904."
+    "title": "Exploring the physiological information of Sun-induced chlorophyll fluorescence through radiative transfer model inversion.",
+    "journal": "Remote Sensing of Environment",
+    "details": ", 215, 97–108.",
+    "faculty": [
+      "yang_peiqi"
+    ]
   },
   {
     "year": 2018,
@@ -874,7 +1333,14 @@
     "doi": "10.1016/j.rse.2018.02.029",
     "title": "Linking canopy scattering of far-red sun-induced chlorophyll fluorescence with reflectance.",
     "journal": "Remote Sensing of Environment",
-    "details": ", 209, 456–467."
+    "details": ", 209, 456–467.",
+    "faculty": [
+      "yang_peiqi"
+    ],
+    "leading": [
+      "yang_peiqi"
+    ],
+    "research": "r2f"
   },
   {
     "year": 2018,
@@ -882,10 +1348,13 @@
     "highlight": [
       "Yang, P."
     ],
-    "doi": "10.1109/IGARSS.2018.8518428",
+    "doi": "10.1109/IGARSS.2018.8517912",
     "title": "Retrieving Photosynthetic Capacity Parameter from Leaf Photochemical Reflectance and Chlorophyll Fluorescence.",
     "journal": "IGARSS 2018 - IEEE International Geoscience and Remote Sensing Symposium",
-    "details": ", 5991–5994."
+    "details": ", 5991–5994.",
+    "faculty": [
+      "yang_peiqi"
+    ]
   },
   {
     "year": 2018,
@@ -896,7 +1365,17 @@
     "doi": "10.1016/j.isprsjprs.2017.12.004",
     "title": "Large off-nadir scan angle of airborne LiDAR can severely affect the estimates of forest structure metrics.",
     "journal": "ISPRS Journal of Photogrammetry and Remote Sensing",
-    "details": ", 136, 13–25."
+    "details": ", 136, 13–25.",
+    "faculty": [
+      "liu_jing"
+    ],
+    "selected": {
+      "liu_jing": 3
+    },
+    "leading": [
+      "liu_jing"
+    ],
+    "research": "forest-structure"
   },
   {
     "year": 2018,
@@ -907,7 +1386,10 @@
     "doi": "10.1016/j.agrformet.2018.08.026",
     "title": "Improving leaf area index (LAI) estimation by correcting for clumping and woody effects using terrestrial laser scanning.",
     "journal": "Agricultural and Forest Meteorology",
-    "details": ", 263, 276–286."
+    "details": ", 263, 276–286.",
+    "faculty": [
+      "liu_jing"
+    ]
   },
   {
     "year": 2018,
@@ -918,7 +1400,10 @@
     "doi": "10.1016/j.jag.2017.09.004",
     "title": "Foliar and woody materials discriminated using terrestrial LiDAR in a mixed natural forest.",
     "journal": "International Journal of Applied Earth Observation and Geoinformation",
-    "details": ", 64, 43–50."
+    "details": ", 64, 43–50.",
+    "faculty": [
+      "liu_jing"
+    ]
   },
   {
     "year": 2018,
@@ -929,7 +1414,13 @@
     "doi": "10.1016/j.scitotenv.2017.10.022",
     "title": "Mapping relative humidity, average and extreme temperature in hot summer over China.",
     "journal": "Science of the Total Environment",
-    "details": ", 615, 875–881."
+    "details": ", 615, 875–881.",
+    "faculty": [
+      "li_long"
+    ],
+    "leading": [
+      "li_long"
+    ]
   },
   {
     "year": 2017,
@@ -940,7 +1431,17 @@
     "doi": "10.1016/j.rse.2017.08.029",
     "title": "The mSCOPE model: A simple adaptation to the SCOPE model to describe reflectance, fluorescence and photosynthesis of vertically heterogeneous canopies.",
     "journal": "Remote Sensing of Environment",
-    "details": ", 201."
+    "details": ", 201.",
+    "faculty": [
+      "yang_peiqi"
+    ],
+    "selected": {
+      "yang_peiqi": 1
+    },
+    "leading": [
+      "yang_peiqi"
+    ],
+    "research": "mscope"
   },
   {
     "year": 2017,
@@ -951,7 +1452,16 @@
     "doi": "10.1016/j.isprsjprs.2017.08.005",
     "title": "Significant effect of topographic normalization of airborne LiDAR data on the retrieval of plant area index profile in mountainous forests.",
     "journal": "ISPRS Journal of Photogrammetry and Remote Sensing",
-    "details": ", 132, 77–87."
+    "details": ", 132, 77–87.",
+    "faculty": [
+      "liu_jing"
+    ],
+    "selected": {
+      "liu_jing": 2
+    },
+    "leading": [
+      "liu_jing"
+    ]
   },
   {
     "year": 2017,
@@ -962,7 +1472,13 @@
     "doi": "10.3390/rs9060536",
     "title": "Quantifying the spatiotemporal trends of canopy layer heat island (CLHI) and its driving factors over Wuhan, China with satellite remote sensing.",
     "journal": "Remote Sensing",
-    "details": ", 9, 536."
+    "details": ", 9, 536.",
+    "faculty": [
+      "li_long"
+    ],
+    "leading": [
+      "li_long"
+    ]
   },
   {
     "year": 2017,
@@ -973,7 +1489,13 @@
     "doi": "10.1007/s12517-017-3002-4",
     "title": "A novel genetic algorithm for optimization of conditioning factors in shallow translational landslides and susceptibility mapping.",
     "journal": "Arabian Journal of Geosciences",
-    "details": ", 10, 209."
+    "details": ", 10, 209.",
+    "faculty": [
+      "li_long"
+    ],
+    "leading": [
+      "li_long"
+    ]
   },
   {
     "year": 2017,
@@ -984,7 +1506,10 @@
     "doi": "10.1016/j.agrformet.2016.08.016",
     "title": "Canopy leaf water content estimated using terrestrial LiDAR.",
     "journal": "Agricultural and Forest Meteorology",
-    "details": ", 232, 152–162."
+    "details": ", 232, 152–162.",
+    "faculty": [
+      "liu_jing"
+    ]
   },
   {
     "year": 2016,
@@ -995,7 +1520,10 @@
     "doi": "10.3390/s16040480",
     "title": "Investigation of atmospheric effects on retrieval of sun-induced fluorescence using hyperspectral imagery.",
     "journal": "Sensors",
-    "details": ", 16(4), 480."
+    "details": ", 16(4), 480.",
+    "faculty": [
+      "yang_peiqi"
+    ]
   },
   {
     "year": 2015,
@@ -1007,7 +1535,13 @@
     "doi": "10.1016/j.isprsjprs.2014.11.009",
     "title": "A new segmentation method for very high resolution imagery using spectral and morphological information.",
     "journal": "ISPRS Journal of Photogrammetry and Remote Sensing",
-    "details": ", 101, 145–162."
+    "details": ", 101, 145–162.",
+    "faculty": [
+      "liu_jing"
+    ],
+    "leading": [
+      "liu_jing"
+    ]
   },
   {
     "year": 2013,
@@ -1015,10 +1549,13 @@
     "highlight": [
       "Yang, P."
     ],
-    "doi": "10.1109/IGARSS.2013.6723460",
+    "doi": "10.1109/IGARSS.2013.6723402",
     "title": "Remote sensing of solar-induced chlorophyll fluorescence from an unmanned airship platform.",
     "journal": "2013 IEEE International Geoscience and Remote Sensing Symposium (IGARSS)",
-    "details": ", 2786–2789."
+    "details": ", 2786–2789.",
+    "faculty": [
+      "yang_peiqi"
+    ]
   },
   {
     "year": 2013,
@@ -1028,7 +1565,12 @@
     ],
     "title": "基于低空成像高光谱系统探测植被日光诱导叶绿素荧光.",
     "journal": "光谱学与光谱分析",
-    "details": ", 33(11), 3101–3105."
+    "details": ", 33(11), 3101–3105.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24555390/",
+    "faculty": [
+      "yang_peiqi"
+    ],
+    "profileTitle": "Remote sensing of chlorophyll fluorescence at airborne level based on unmanned airship platform and hyperspectral sensor."
   },
   {
     "year": 2013,
@@ -1038,16 +1580,236 @@
     ],
     "title": "基于近地面高光谱影像的冬小麦日光诱导叶绿素荧光提取与分析.",
     "journal": "光谱学与光谱分析",
-    "details": ", 33(11), 3101–3105."
+    "details": ", 33(9), 2451–2454.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24369651/",
+    "faculty": [
+      "yang_peiqi"
+    ]
   },
   {
     "year": 2012,
-    "authors": "王冉，刘志刚 杨沛琦",
+    "authors": "王冉，刘志刚，杨沛琦",
     "highlight": [
       "杨沛琦"
     ],
-    "title": "植物日光诱导叶绿素荧光遥感原理及研究进展.",
+    "title": "植物日光诱导叶绿素荧光的遥感原理及研究进展.",
     "journal": "地球科学进展",
-    "details": ", 27(11), 1221."
+    "details": ", 27(11), 1221–1228.",
+    "faculty": [
+      "yang_peiqi"
+    ],
+    "profileTitle": "Principle and progress in remote sensing of vegetation solar-induced chlorophyll fluorescence."
+  },
+  {
+    "year": 2026,
+    "authors": "Jin, J., Cheng, X., Cai, Y., Qin, Y., Zhu, Q., Wang, W., Yang, P., Qi, J., Zhou, F., Yang, G., Wu, J.",
+    "highlight": [
+      "Yang, P."
+    ],
+    "title": "Guiding VI selection for phenology monitoring: Differential sensitivity of vegetation indices to temporal dynamics in canopy leaf area and pigment.",
+    "journal": "Remote Sensing of Environment",
+    "details": ", 335, 115296.",
+    "doi": "10.1016/j.rse.2026.115296",
+    "faculty": [
+      "yang_peiqi"
+    ]
+  },
+  {
+    "year": 2026,
+    "authors": "Shi, Z., Shi, S., Yang, P., Gong, W., Liu, C., Wang, B., Niu, J., Wu, M.",
+    "highlight": [
+      "Yang, P."
+    ],
+    "title": "Quantifying vertical heterogeneity of forest gross primary production using hyperspectral and LiDAR data.",
+    "journal": "International Journal of Applied Earth Observation and Geoinformation",
+    "details": ", 146, 105094.",
+    "doi": "10.1016/j.jag.2026.105094",
+    "faculty": [
+      "yang_peiqi"
+    ]
+  },
+  {
+    "year": 2026,
+    "authors": "Yang, P., Li, L., Zhan, W., Li, Y., Liu, J., Zhang, W., Peñuelas, J.",
+    "highlight": [
+      "Yang, P.",
+      "Li, L.",
+      "Liu, J."
+    ],
+    "title": "Land-use management unevenly amplifies urban browning in a greening world.",
+    "journal": "Research Square (preprint)",
+    "details": ".",
+    "profileOnly": true,
+    "doi": "10.21203/rs.3.rs-8093706/v1",
+    "faculty": [
+      "yang_peiqi",
+      "liu_jing",
+      "li_long"
+    ],
+    "leading": [
+      "yang_peiqi",
+      "li_long"
+    ]
+  },
+  {
+    "year": 2026,
+    "authors": "Han, D., Liu, J.*, Xu, S., Yin, T., Liu, S., Zhang, R., Yang, P.",
+    "highlight": [
+      "Liu, J.*",
+      "Yang, P."
+    ],
+    "title": "Estimation of canopy fAPAR using optical reflectance and airborne LiDAR data.",
+    "journal": "Remote Sensing of Environment",
+    "details": ", 332, 115065.",
+    "doi": "10.1016/j.rse.2025.115065",
+    "faculty": [
+      "yang_peiqi",
+      "liu_jing"
+    ],
+    "selected": {
+      "liu_jing": 9
+    },
+    "leading": [
+      "liu_jing"
+    ]
+  },
+  {
+    "year": 2023,
+    "authors": "Yang, P.*, Wang, M., Yuan, H., He, C., Cong, L.",
+    "highlight": [
+      "Yang, P."
+    ],
+    "title": "Using contour loss constraining residual attention U-net on optical remote sensing interpretation.",
+    "journal": "The Visual Computer",
+    "details": ", 39(9), 4279–4291.",
+    "profileOnly": true,
+    "doi": "10.1007/s00371-022-02590-3",
+    "faculty": [
+      "yang_peiqi"
+    ],
+    "leading": [
+      "yang_peiqi"
+    ]
+  },
+  {
+    "year": 2023,
+    "authors": "Wang, N.*, Yang, P., Clevers, J.G.P.W., Wieneke, S., Kooistra, L.",
+    "highlight": [
+      "Yang, P."
+    ],
+    "title": "Decoupling physiological and non-physiological responses of sugar beet to water stress from sun-induced chlorophyll fluorescence.",
+    "journal": "Remote Sensing of Environment",
+    "details": ", 286, 113445.",
+    "profileOnly": true,
+    "doi": "10.1016/j.rse.2022.113445",
+    "faculty": [
+      "yang_peiqi"
+    ]
+  },
+  {
+    "year": 2020,
+    "authors": "van der Tol, C., Yang, P.",
+    "highlight": [
+      "Yang, P."
+    ],
+    "title": "From SIF to photosynthesis: Achievements, challenges and opportunities.",
+    "journal": "",
+    "details": " AGU Fall Meeting Abstracts 2020, B039-02.",
+    "profileOnly": true,
+    "url": "https://ui.adsabs.harvard.edu/abs/2020AGUFMB039...02V/abstract",
+    "faculty": [
+      "yang_peiqi"
+    ]
+  },
+  {
+    "year": 2020,
+    "authors": "Yang, P., van der Tol, C., Yin, T., Verhoef, W.",
+    "highlight": [
+      "Yang, P."
+    ],
+    "title": "The SPART model: A soil-plant-atmosphere radiative transfer model for satellite measurements in the solar spectrum.",
+    "journal": "Remote Sensing of Environment",
+    "details": ", 247, 111870.",
+    "doi": "10.1016/j.rse.2020.111870",
+    "faculty": [
+      "yang_peiqi"
+    ],
+    "leading": [
+      "yang_peiqi"
+    ],
+    "research": "spart"
+  },
+  {
+    "year": 2020,
+    "authors": "Celesti, M., Biriukova, K., Campbell, P. K. E., Cesana, I., Cogliati, S., Damm, A., Drusch, M., Julitta, T., Middleton, E., Migliavacca, M., Miglietta, F., Panigada, C., Rascher, U., Rossini, M., Schuettemeyer, D., Tagliabue, G., van der Tol, C., Verrelst, J., Yang, P., Colombo, R.",
+    "highlight": [
+      "Yang, P."
+    ],
+    "title": "Exploring continuous time series of vegetation hyperspectral reflectance and solar-induced fluorescence through radiative transfer model inversion.",
+    "journal": "",
+    "details": " EGU General Assembly 2020, EGU2020-14904.",
+    "profileOnly": true,
+    "doi": "10.5194/egusphere-egu2020-14904",
+    "faculty": [
+      "yang_peiqi"
+    ]
+  },
+  {
+    "year": 2019,
+    "authors": "Bayat, B., van der Tol, C., Yang, P., Verhoef, W.",
+    "highlight": [
+      "Yang, P."
+    ],
+    "title": "Extending the SCOPE model to combine optical reflectance and soil moisture observations for remote sensing of ecosystem functioning under water stress conditions.",
+    "journal": "Remote Sensing of Environment",
+    "details": ", 221, 286–301.",
+    "profileOnly": true,
+    "doi": "10.1016/j.rse.2018.11.021",
+    "faculty": [
+      "yang_peiqi"
+    ]
+  },
+  {
+    "year": 2018,
+    "authors": "Vilfan, N., van der Tol, C., Yang, P., Wyber, R., Malenovský, Z., Robinson, S. A., Verhoef, W.",
+    "highlight": [
+      "Yang, P."
+    ],
+    "title": "Extending Fluspect to simulate xanthophyll driven leaf reflectance dynamics.",
+    "journal": "Remote Sensing of Environment",
+    "details": ", 211, 345–356.",
+    "profileOnly": true,
+    "doi": "10.1016/j.rse.2018.04.012",
+    "faculty": [
+      "yang_peiqi"
+    ]
+  },
+  {
+    "year": 2015,
+    "authors": "Yang, P., et al.",
+    "highlight": [
+      "Yang, P."
+    ],
+    "title": "Evaluating canopy reflectance models with hyperspectral data.",
+    "journal": "IEEE Transactions on Geoscience and Remote Sensing",
+    "details": ", 53(12), 6542–6556.",
+    "profileOnly": true,
+    "faculty": [
+      "yang_peiqi"
+    ]
+  },
+  {
+    "year": 2014,
+    "authors": "Yang, P., et al.",
+    "highlight": [
+      "Yang, P."
+    ],
+    "title": "Comparing SCOPE and FLUX models for ecosystem photosynthesis estimation.",
+    "journal": "Biogeosciences",
+    "details": ", 11, 4413–4427.",
+    "profileOnly": true,
+    "faculty": [
+      "yang_peiqi"
+    ]
   }
 ]
