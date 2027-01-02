@@ -1,8 +1,19 @@
 /* Shared student list and profile renderer. No build tools or network fetches. */
 (() => {
     "use strict";
-    const students = window.VAMOS_STUDENTS || [];
-    const categories = [
+    const zh = document.documentElement.lang === "zh-CN";
+    const localize = item => zh && item.zh ? { ...item, ...item.zh } : item;
+    const students = (window.VAMOS_STUDENTS || []).map(student => ({
+        ...localize(student),
+        details: (student.details || []).map(localize)
+    }));
+    const categories = zh ? [
+        ["phd", "博士后与博士研究生"],
+        ["master", "硕士研究生"],
+        ["undergrad", "本科生"],
+        ["visiting", "访问学生"],
+        ["alumni", "校友"]
+    ] : [
         ["phd", "Postdocs and PhD Candidates"],
         ["master", "Master Students"],
         ["undergrad", "Undergraduates"],
@@ -28,7 +39,7 @@
     function image(src, alt, className) {
         if (!src) return null;
         const img = el("img", className);
-        img.src = src;
+        img.src = zh && src.startsWith("images/") ? "../" + src : src;
         img.alt = alt || "";
         img.loading = "lazy";
         return img;
@@ -46,7 +57,7 @@
         const period = cardPeriod(student);
         if (period) summary.append(el("span", "student-card-year", period));
         if (student.research) summary.append(el("p", "student-card-research", student.research));
-        a.append(portrait, summary, el("span", "student-card-action", "View profile →"));
+        a.append(portrait, summary, el("span", "student-card-action", zh ? "查看详情 →" : "View profile →"));
         card.append(a);
         return card;
     }
@@ -66,8 +77,8 @@
             const title = document.getElementById("student-category-title");
             const count = document.getElementById("student-count");
             if (title) title.textContent = categoryLabel(key);
-            if (count) count.textContent = members.length + (members.length === 1 ? " member" : " members");
-            if (!members.length) grid.append(el("p", "student-empty", "No students listed in this category."));
+            if (count) count.textContent = members.length + (zh ? " 人" : members.length === 1 ? " member" : " members");
+            if (!members.length) grid.append(el("p", "student-empty", zh ? "该分类暂无成员。" : "No students listed in this category."));
             else members.forEach(s => grid.append(makeCard(s)));
         }
         categories.forEach(([key, name]) => {
@@ -82,7 +93,8 @@
     function makeDetail(label, value, rich) {
         if (value === undefined || value === null || String(value).trim() === "") return null;
         const block = el("div", "info-block");
-        if (label) block.append(el("h3", "student-detail-heading", label));
+        const labels = {"Email": "电子邮箱", "Research Interests": "研究方向", "Education Background": "教育背景", "Enrollment Year": "入学年份", "Hometown": "家乡", "Honors & Awards": "荣誉与奖励", "Future Plan": "毕业去向", "Publications": "学术论文", "Personal": "个人信息", "Entry & Exit": "加入与离组时间", "Selected Publications": "精选论文", "Honors and Awards": "荣誉与奖励", "Honors": "荣誉", "Research Outputs": "科研成果", "Education & Research Experience": "教育与科研经历", "Education Background & Research Experience": "教育与科研经历", "Member": "成员", "Entry": "加入时间", "Graduation Year": "毕业年份"};
+        if (label) block.append(el("h3", "student-detail-heading", zh ? labels[label] || label : label));
         const content = el("div", rich ? "student-detail-rich" : "student-detail-text");
         if (rich) {
             // Rich HTML is for trusted, repository-maintained profile text and links.
@@ -100,14 +112,14 @@
         const main = document.getElementById("student-profile");
         if (!main) return;
         const student = students.find(s => s.id === params.get("id"));
-        const back = el("a", "back-link", "← Back to Students");
+        const back = el("a", "back-link", zh ? "← 返回学生列表" : "← Back to Students");
         back.href = "students.html";
         if (!student) {
-            main.append(el("h2", "section-title", "Student profile not found"), back);
+            main.append(el("h2", "section-title", zh ? "未找到该学生的资料" : "Student profile not found"), back);
             return;
         }
         document.title = student.name + " | VAMOS";
-        const url = "https://vamosgeolab.github.io/" + href(student);
+        const url = "https://vamosgeolab.github.io/" + (zh ? "zh/" : "") + href(student);
         const canonical = document.createElement("link");
         canonical.rel = "canonical";
         canonical.href = url;

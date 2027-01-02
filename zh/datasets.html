@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>数据集 | VAMOS GeoLab · 南京师范大学</title>
+  <meta name="description" content="获取树木点云、小麦冠层光谱与荧光、叶倾角及光伏电站数据。">
+  <link rel="canonical" href="https://vamosgeolab.github.io/zh/datasets.html">
+  <meta property="og:title" content="数据集 | VAMOS GeoLab · 南京师范大学">
+  <meta property="og:description" content="获取树木点云、小麦冠层光谱与荧光、叶倾角及光伏电站数据。">
+  <meta property="og:url" content="https://vamosgeolab.github.io/zh/datasets.html">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://vamosgeolab.github.io/images/research/banner2.png">
+  <meta name="twitter:card" content="summary_large_image">
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="../components/layout.css">
+    <script defer src="../components/layout.js"></script>
+    <link rel="stylesheet" href="../datasets.css">
+    <script defer src="../components/datasets.js"></script>
+</head>
+<body>
+    <site-header></site-header>
+    <main>
+        <section class="dataset-list" aria-label="科研数据集">
+            <h2>数据集</h2>
+            <div class="dataset-tabs" aria-label="选择数据集">
+                <a href="#huashutrees" id="tab-huashutrees">HuashuTrees</a>
+                <a href="#wheat" id="tab-wheat">小麦冠层</a>
+                <a href="#beech" id="tab-beech">欧洲山毛榉</a>
+                <a href="#chinapv" id="tab-chinapv">ChinaPV</a>
+                <a href="#yrd-pv-2025" id="tab-yrd-pv-2025">YRD_PV_2025</a>
+            </div>
+
+            <article class="dataset-card" id="huashutrees">
+                <div class="dataset-gallery">
+                    <figure>
+                        <a href="../images/Datasets/HuashuTrees.jpg" target="_blank" rel="noopener">
+                            <img src="../images/Datasets/HuashuTrees.jpg" alt="样地和单木尺度的实测数据与点云文件。" loading="lazy">
+                        </a>
+                        <figcaption>样地和单木尺度的实测数据与点云文件。</figcaption>
+                    </figure>
+                    <figure>
+                        <a href="../images/Datasets/huashu-seasons.jpg" target="_blank" rel="noopener">
+                            <img src="../images/Datasets/huashu-seasons.jpg" alt="落叶期、展叶期的激光扫描结果及野外照片。" loading="lazy">
+                        </a>
+                        <figcaption>落叶期、展叶期的激光扫描结果及野外照片。</figcaption>
+                    </figure>
+                    <figure>
+                        <a href="../images/Datasets/huashu-labels.jpg" target="_blank" rel="noopener">
+                            <img src="../images/Datasets/huashu-labels.jpg" alt="单木点云中绿色表示叶片，棕色表示木质部分。" loading="lazy">
+                        </a>
+                        <figcaption>单木点云中绿色表示叶片，棕色表示木质部分。</figcaption>
+                    </figure>
+                </div>
+                <div class="dataset-info">
+                    <h3>HuashuTrees：多时相多树种地基激光点云语义标注数据集（2025 年）</h3>
+                    <p>HuashuTrees 收录了多个树种在落叶期和展叶期的地基激光扫描数据。标注区分叶片和木质结构，可用于比较树木结构的季节变化、分析单木形态和测试点云语义分割方法。</p>
+                    <p>联系教授： <a href="mailto:jingliugeo@njnu.edu.cn">刘婧 (jingliugeo@njnu.edu.cn)</a></p>
+                    <h4>数据获取</h4>
+                    <a href="https://www.geodata.cn/main/face_science_detail?typeName=face_science&amp;guid=151323798580567" target="_blank" rel="noopener noreferrer">国家地球系统科学数据中心</a>
+                    <a href="https://zenodo.org/records/19621699" target="_blank" rel="noopener noreferrer">Zenodo</a>
+                    <h4>相关论文</h4>
+                    <a href="https://doi.org/10.1038/s41597-026-08199-8" target="_blank" rel="noopener noreferrer">HuashuTrees 数据论文 · Scientific Data（2026 年）</a>
+                </div>
+            </article>
+
+            <article class="dataset-card" id="wheat">
+                <div class="dataset-gallery">
+                    <figure>
+                        <a href="../images/Datasets/Seasonal%20Multi-Angular.jpg" target="_blank" rel="noopener">
+                            <img src="../images/Datasets/Seasonal%20Multi-Angular.jpg" alt="冬小麦冠层反射率和荧光的多角度观测。" loading="lazy">
+                        </a>
+                        <figcaption>冬小麦冠层反射率和荧光的多角度观测。</figcaption>
+                    </figure>
+                </div>
+                <div class="dataset-info">
+                    <h3>小麦冠层光谱反射率与日光诱导叶绿素荧光多角度逐小时季节观测数据集（2026 年）</h3>
+                    <p>本数据集包含冬小麦冠层高光谱反射率和日光诱导叶绿素荧光（SIF）的多角度逐小时观测，覆盖不同季节。同步实测参数包括叶面积指数、叶片叶绿素含量、株高和平均叶倾角。</p>
+                    <p>数据可用于验证多角度遥感方法、评估冠层辐射传输模型，以及反演植被结构、生化和生理参数。</p>
+                    <p>联系教授： <a href="mailto:p.yang@njnu.edu.cn">杨沛琦 (p.yang@njnu.edu.cn)</a></p>
+                    <h4>数据获取</h4>
+                    <a href="https://www.nesdc.org.cn/sdo/detail?id=6aeaf02f7e281726cbd2b435&amp;subjectCode=1361&amp;menuId=team" target="_blank" rel="noopener noreferrer">国家生态科学数据中心</a>
+                    <h4>相关论文</h4>
+                    <a href="https://doi.org/10.1038/s41597-026-08012-6" target="_blank" rel="noopener noreferrer">Yang, P., Zhang, R., Han, D. et al. (2026). Seasonal Multi-Angular Hourly Observations of Spectral Reflectance and Solar-Induced Chlorophyll Fluorescence in a Wheat Canopy. Scientific Data.</a>
+                </div>
+            </article>
+
+            <article class="dataset-card" id="beech">
+                <div class="dataset-gallery">
+                    <figure>
+                        <a href="../images/Datasets/beech-plots.jpg" target="_blank" rel="noopener">
+                            <img src="../images/Datasets/beech-plots.jpg" alt="德国巴伐利亚森林国家公园机载激光扫描范围及山毛榉样地分布。" loading="lazy">
+                        </a>
+                        <figcaption>德国巴伐利亚森林国家公园机载激光扫描范围及山毛榉样地分布。</figcaption>
+                    </figure>
+                    <figure>
+                        <a href="../images/Datasets/beech-points.jpg" target="_blank" rel="noopener">
+                            <img src="../images/Datasets/beech-points.jpg" alt="枝叶分离前后的地基激光点云。" loading="lazy">
+                        </a>
+                        <figcaption>枝叶分离前后的地基激光点云。</figcaption>
+                    </figure>
+                    <figure>
+                        <a href="../images/Datasets/beech-angles.jpg" target="_blank" rel="noopener">
+                            <img src="../images/Datasets/beech-angles.jpg" alt="B01 样地冠层上、中、下层的叶倾角分布。" loading="lazy">
+                        </a>
+                        <figcaption>B01 样地冠层上、中、下层的叶倾角分布。</figcaption>
+                    </figure>
+                </div>
+                <div class="dataset-info">
+                    <h3>欧洲温带阔叶林山毛榉叶倾角分布数据集（2017 年）</h3>
+                    <p>本数据集描述了德国巴伐利亚森林国家公园温带阔叶林中，叶倾角随冠层高度的变化。团队从欧洲山毛榉样地的地基激光扫描点云中分离出叶片和木质部分，并利用叶片点云估算倾角。</p>
+                    <p>图中展示了机载激光扫描范围内的样地位置，以及 B01 样地不同冠层高度的叶倾角分布。</p>
+                    <h4>数据获取</h4>
+                    <a href="https://github.com/qingfengxitu/leaf_angle_TLSpc" target="_blank" rel="noopener noreferrer">GitHub 叶倾角数据与代码仓库</a>
+                    <h4>相关论文</h4>
+                    <a href="https://doi.org/10.1016/j.isprsjprs.2019.01.005" target="_blank" rel="noopener noreferrer">Liu, J. et al. (2019). Variation of leaf angle distribution quantified by terrestrial LiDAR in natural European beech forest. ISPRS Journal of Photogrammetry and Remote Sensing, 148, 208–220.</a>
+                </div>
+            </article>
+
+            <article class="dataset-card" id="chinapv">
+                <div class="dataset-gallery">
+                    <figure>
+                        <a href="../images/Datasets/chinapv-2015.jpg" target="_blank" rel="noopener">
+                            <img src="../images/Datasets/chinapv-2015.jpg" alt="2015 年中国光伏电站空间分布。" loading="lazy">
+                        </a>
+                        <figcaption>2015 年中国光伏电站空间分布。</figcaption>
+                    </figure>
+                    <figure>
+                        <a href="../images/Datasets/chinapv-2020.jpg" target="_blank" rel="noopener">
+                            <img src="../images/Datasets/chinapv-2020.jpg" alt="2020 年中国光伏电站空间分布。" loading="lazy">
+                        </a>
+                        <figcaption>2020 年中国光伏电站空间分布。</figcaption>
+                    </figure>
+                    <figure>
+                        <a href="../images/Datasets/chinapv-growth.jpg" target="_blank" rel="noopener">
+                            <img src="../images/Datasets/chinapv-growth.jpg" alt="中国各省份光伏电站对比。" loading="lazy">
+                        </a>
+                        <figcaption>中国各省份光伏电站对比。</figcaption>
+                    </figure>
+                </div>
+                <div class="dataset-info">
+                    <h3>ChinaPV：中国光伏电站空间分布数据集（2015、2020 年）</h3>
+                    <p>ChinaPV 描绘了 2015 年和 2020 年中国光伏电站的分布。每条记录包含电站面积、经纬度、所属省份及城乡属性。两期地图反映了五年间电站空间分布的变化。</p>
+                    <p>团队在 Google Earth Engine 平台上利用随机森林分类模型处理 Landsat 8 影像，结合形态学运算、夜间灯光数据、轮廓细化和目视解译优化电站边界。数据以 Esri Shapefile 格式存储。</p>
+                    <h4>数据获取</h4>
+                    <a href="https://nnu.geodata.cn/data/datadetails.html?dataguid=80879992372214&amp;docid=7" target="_blank" rel="noopener noreferrer">国家地球系统科学数据中心</a>
+                    <a href="https://zenodo.org/records/14292571" target="_blank" rel="noopener noreferrer">Zenodo</a>
+                    <h4>相关论文</h4>
+                    <a href="https://doi.org/10.1038/s41597-024-04356-z" target="_blank" rel="noopener noreferrer">Liu, J., Wang, J. &amp; Li, L. (2024). Vectorized solar photovoltaic installation dataset across China in 2015 and 2020. Scientific Data, 11, 1446.</a>
+                    <a href="https://doi.org/10.3390/rs14246296" target="_blank" rel="noopener noreferrer">Wang, J., Liu, J. &amp; Li, L. (2022). Detecting Photovoltaic Installations in Diverse Landscapes Using Open Multi-Source Remote Sensing Data. Remote Sensing, 14, 6296.</a>
+                </div>
+            </article>
+
+            <article class="dataset-card" id="yrd-pv-2025">
+                <div class="dataset-gallery">
+                    <figure>
+                        <a href="../images/Datasets/yrd-pv-2025.jpg" target="_blank" rel="noopener">
+                            <img src="../images/Datasets/yrd-pv-2025.jpg" alt="图中对比了 2015、2020 和 2025 年的分布。蓝色代表上海，绿色代表江苏，紫色代表浙江，橙色代表安徽。下载数据为 2025 年。" loading="lazy">
+                        </a>
+                        <figcaption>图中对比了 2015、2020 和 2025 年的分布。蓝色代表上海，绿色代表江苏，紫色代表浙江，橙色代表安徽。下载数据为 2025 年。</figcaption>
+                    </figure>
+                </div>
+                <div class="dataset-info">
+                    <h3>长三角地区光伏电站空间分布数据集（2025 年）</h3>
+                    <p>YRD_PV_2025 覆盖上海、江苏、浙江和安徽。每个光伏电站面要素记录位置、面积、周长、所属省市及城乡属性。数据采用 WGS 84 坐标系，以 Esri Shapefile 格式存储。</p>
+                    <p>团队在 Google Earth Engine 平台利用随机森林分类器识别潜在电站，再使用 SAM_LoRA 对高分辨率卫星影像中的电站边界进行精细提取。作者报告的总体精度超过 98%。</p>
+                    <h4>数据获取</h4>
+                    <a href="https://zenodo.org/records/20808071" target="_blank" rel="noopener noreferrer">Zenodo</a>
+                </div>
+            </article>
+        </section>
+    </main>
+    <site-footer></site-footer>
+</body>
+</html>

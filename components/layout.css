@@ -304,3 +304,8 @@ body > site-footer {
     margin-top: auto;
     flex-shrink: 0;
 }
+
+.site-header nav a.language-switch {
+    border-left: 1px solid #ffffff99;
+    padding-left: 1em;
+}
