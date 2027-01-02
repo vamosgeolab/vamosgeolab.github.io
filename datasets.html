@@ -4,10 +4,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Datasets | VAMOS GeoLab · Nanjing Normal University</title>
-  <meta name="description" content="Find vegetation remote sensing datasets, access links and data contacts from VAMOS GeoLab.">
+  <meta name="description" content="Explore VAMOS GeoLab datasets on tree structure, wheat canopy fluorescence, leaf angles and solar photovoltaic installations in China.">
   <link rel="canonical" href="https://vamosgeolab.github.io/datasets.html">
   <meta property="og:title" content="Datasets | VAMOS GeoLab · Nanjing Normal University">
-  <meta property="og:description" content="Find vegetation remote sensing datasets, access links and data contacts from VAMOS GeoLab.">
+  <meta property="og:description" content="Explore VAMOS GeoLab datasets on tree structure, wheat canopy fluorescence, leaf angles and solar photovoltaic installations in China.">
   <meta property="og:url" content="https://vamosgeolab.github.io/datasets.html">
   <meta property="og:type" content="website">
   <meta property="og:image" content="https://vamosgeolab.github.io/images/research/banner2.png">
@@ -15,161 +15,159 @@
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="components/layout.css">
     <script defer src="components/layout.js"></script>
-    <style>
-        .dataset-intro { margin-bottom: 15px; }
-        .dataset-intro p { color: #555; }
-        .dataset-list { display: grid; gap: 20px; }
-        .dataset-card {
-            display: grid;
-            grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
-            align-items: center;
-            gap: 24px;
-            padding: 24px;
-            background: #fff;
-            border-radius: 10px;
-            box-shadow: 0 4px 12px rgba(0,0,0,.08);
-        }
-        .dataset-card img {
-            display: block;
-            width: 100%;
-            height: auto;
-            border-radius: 8px;
-            object-fit: contain;
-        }
-        .dataset-info { min-width: 0; }
-        .dataset-info h3 { color: #004d40; margin: 0 0 10px; }
-        .dataset-info p { line-height: 1.7; overflow-wrap: anywhere; }
-        .dataset-link {
-            display: inline-block;
-            margin-top: 12px;
-            color: #004d40;
-            font-weight: 600;
-            text-decoration: underline;
-        }
-        .dataset-empty { color: #555; padding: 24px; text-align: center; }
-        @media (max-width: 700px) {
-            .dataset-card { grid-template-columns: 1fr; gap: 16px; padding: 18px; }
-        }
-    </style>
+    <link rel="stylesheet" href="datasets.css">
+    <script defer src="components/datasets.js"></script>
 </head>
 <body>
     <site-header></site-header>
     <main>
-        <section class="dataset-intro">
-            <h2>Datasets</h2>
-            <p>Explore datasets developed by the VAMOS Group for vegetation and environmental remote sensing research.</p>
-        </section>
         <section class="dataset-list" aria-label="Research datasets">
+            <h2>Datasets</h2>
+            <div class="dataset-tabs" aria-label="Choose a dataset">
+                <a href="#huashutrees" id="tab-huashutrees">HuashuTrees</a>
+                <a href="#wheat" id="tab-wheat">Wheat Canopy</a>
+                <a href="#beech" id="tab-beech">European Beech</a>
+                <a href="#chinapv" id="tab-chinapv">ChinaPV</a>
+                <a href="#yrd-pv-2025" id="tab-yrd-pv-2025">YRD_PV_2025</a>
+            </div>
 
-<article class="dataset-card">
+            <article class="dataset-card" id="huashutrees">
+                <div class="dataset-gallery">
+                    <figure>
+                        <a href="images/Datasets/HuashuTrees.jpg" target="_blank" rel="noopener">
+                            <img src="images/Datasets/HuashuTrees.jpg" alt="Field measurements and point cloud files at plot and tree level." loading="lazy">
+                        </a>
+                        <figcaption>Field measurements and point cloud files at plot and tree level.</figcaption>
+                    </figure>
+                    <figure>
+                        <a href="images/Datasets/huashu-seasons.jpg" target="_blank" rel="noopener">
+                            <img src="images/Datasets/huashu-seasons.jpg" alt="Leaf-off and leaf-on laser scans alongside field photographs." loading="lazy">
+                        </a>
+                        <figcaption>Leaf-off and leaf-on laser scans alongside field photographs.</figcaption>
+                    </figure>
+                    <figure>
+                        <a href="images/Datasets/huashu-labels.jpg" target="_blank" rel="noopener">
+                            <img src="images/Datasets/huashu-labels.jpg" alt="Tree point clouds with leaves in green and wood in brown." loading="lazy">
+                        </a>
+                        <figcaption>Tree point clouds with leaves in green and wood in brown.</figcaption>
+                    </figure>
+                </div>
+                <div class="dataset-info">
+                    <h3>HuashuTrees: annotated laser scans of individual trees (2025)</h3>
+                    <p>HuashuTrees pairs terrestrial laser scans of multiple tree species from leaf-on and leaf-off seasons. The annotations distinguish leaves from woody structures, making it possible to compare tree architecture across seasons and test point cloud segmentation methods.</p>
+                    <p>Contact Prof. <a href="mailto:jingliugeo@njnu.edu.cn">Jing Liu (jingliugeo@njnu.edu.cn)</a></p>
+                    <h4>Data access</h4>
+                    <a href="https://www.geodata.cn/main/face_science_detail?typeName=face_science&amp;guid=151323798580567" target="_blank" rel="noopener noreferrer">National Earth System Science Data Center</a>
+                    <a href="https://zenodo.org/records/19621699" target="_blank" rel="noopener noreferrer">Zenodo</a>
+                    <h4>Related publication</h4>
+                    <a href="https://doi.org/10.1038/s41597-026-08199-8" target="_blank" rel="noopener noreferrer">HuashuTrees data paper · Scientific Data (2026)</a>
+                </div>
+            </article>
 
-    <img src="images/Datasets/HuashuTrees.jpg"
-         alt="HuashuTrees Dataset Overview"
-         loading="lazy">
+            <article class="dataset-card" id="wheat">
+                <div class="dataset-gallery">
+                    <figure>
+                        <a href="images/Datasets/Seasonal%20Multi-Angular.jpg" target="_blank" rel="noopener">
+                            <img src="images/Datasets/Seasonal%20Multi-Angular.jpg" alt="Multi-angular observations of reflectance and fluorescence in a winter wheat canopy." loading="lazy">
+                        </a>
+                        <figcaption>Multi-angular observations of reflectance and fluorescence in a winter wheat canopy.</figcaption>
+                    </figure>
+                </div>
+                <div class="dataset-info">
+                    <h3>Seasonal multi-angular observations of wheat canopy reflectance and fluorescence (2026)</h3>
+                    <p>This dataset combines hourly measurements of hyperspectral reflectance and solar-induced chlorophyll fluorescence (SIF) in winter wheat across viewing angles and seasons. Field measurements include leaf area index, leaf chlorophyll content, plant height and mean leaf inclination angle.</p>
+                    <p>The observations support validation of multi-angular remote sensing methods, evaluation of canopy radiative transfer models and retrieval of structural, biochemical and physiological properties.</p>
+                    <p>Contact Prof. <a href="mailto:p.yang@njnu.edu.cn">Peiqi Yang (p.yang@njnu.edu.cn)</a></p>
+                    <h4>Data access</h4>
+                    <a href="https://www.nesdc.org.cn/sdo/detail?id=6aeaf02f7e281726cbd2b435&amp;subjectCode=1361&amp;menuId=team" target="_blank" rel="noopener noreferrer">National Ecosystem Science Data Center</a>
+                    <h4>Related publication</h4>
+                    <a href="https://doi.org/10.1038/s41597-026-08012-6" target="_blank" rel="noopener noreferrer">Yang, P., Zhang, R., Han, D. et al. (2026). Seasonal Multi-Angular Hourly Observations of Spectral Reflectance and Solar-Induced Chlorophyll Fluorescence in a Wheat Canopy. Scientific Data.</a>
+                </div>
+            </article>
 
-    <div class="dataset-info">
+            <article class="dataset-card" id="beech">
+                <div class="dataset-gallery">
+                    <figure>
+                        <a href="images/Datasets/beech-plots.jpg" target="_blank" rel="noopener">
+                            <img src="images/Datasets/beech-plots.jpg" alt="Airborne laser survey transects and beech plots in Bavarian Forest National Park, Germany." loading="lazy">
+                        </a>
+                        <figcaption>Airborne laser survey transects and beech plots in Bavarian Forest National Park, Germany.</figcaption>
+                    </figure>
+                    <figure>
+                        <a href="images/Datasets/beech-points.jpg" target="_blank" rel="noopener">
+                            <img src="images/Datasets/beech-points.jpg" alt="Terrestrial laser scans before and after separating leaves from woody material." loading="lazy">
+                        </a>
+                        <figcaption>Terrestrial laser scans before and after separating leaves from woody material.</figcaption>
+                    </figure>
+                    <figure>
+                        <a href="images/Datasets/beech-angles.jpg" target="_blank" rel="noopener">
+                            <img src="images/Datasets/beech-angles.jpg" alt="Leaf angle distributions in the upper, middle and lower canopy of plot B01." loading="lazy">
+                        </a>
+                        <figcaption>Leaf angle distributions in the upper, middle and lower canopy of plot B01.</figcaption>
+                    </figure>
+                </div>
+                <div class="dataset-info">
+                    <h3>Leaf angle distributions in European beech forests (2017)</h3>
+                    <p>This dataset describes how leaf inclination varies with height in temperate broadleaf forest in Germany’s Bavarian Forest National Park. The team separated leaf and woody points in terrestrial laser scans of European beech plots and used the leaf points to estimate inclination angles.</p>
+                    <p>The figures show where the plots lie within the airborne laser survey and how the leaf angle distribution changes between canopy layers in plot B01.</p>
+                    <h4>Data access</h4>
+                    <a href="https://github.com/qingfengxitu/leaf_angle_TLSpc" target="_blank" rel="noopener noreferrer">Leaf angle repository on GitHub</a>
+                    <h4>Related publication</h4>
+                    <a href="https://doi.org/10.1016/j.isprsjprs.2019.01.005" target="_blank" rel="noopener noreferrer">Liu, J. et al. (2019). Variation of leaf angle distribution quantified by terrestrial LiDAR in natural European beech forest. ISPRS Journal of Photogrammetry and Remote Sensing, 148, 208–220.</a>
+                </div>
+            </article>
 
-        <h3>1. HuashuTrees: A Multi-Temporal and Multi-Species
-            Semantically Annotated Terrestrial Laser Scanning
-            Point Cloud Dataset (2025)</h3>
+            <article class="dataset-card" id="chinapv">
+                <div class="dataset-gallery">
+                    <figure>
+                        <a href="images/Datasets/chinapv-2015.jpg" target="_blank" rel="noopener">
+                            <img src="images/Datasets/chinapv-2015.jpg" alt="Locations of photovoltaic installations in China in 2015." loading="lazy">
+                        </a>
+                        <figcaption>Locations of photovoltaic installations in China in 2015.</figcaption>
+                    </figure>
+                    <figure>
+                        <a href="images/Datasets/chinapv-2020.jpg" target="_blank" rel="noopener">
+                            <img src="images/Datasets/chinapv-2020.jpg" alt="Locations of photovoltaic installations in China in 2020." loading="lazy">
+                        </a>
+                        <figcaption>Locations of photovoltaic installations in China in 2020.</figcaption>
+                    </figure>
+                    <figure>
+                        <a href="images/Datasets/chinapv-growth.jpg" target="_blank" rel="noopener">
+                            <img src="images/Datasets/chinapv-growth.jpg" alt="Provincial comparison of photovoltaic installations in China." loading="lazy">
+                        </a>
+                        <figcaption>Provincial comparison of photovoltaic installations in China.</figcaption>
+                    </figure>
+                </div>
+                <div class="dataset-info">
+                    <h3>ChinaPV: solar photovoltaic installations across China (2015 and 2020)</h3>
+                    <p>ChinaPV maps photovoltaic installations across China in 2015 and 2020. Each record gives the installation’s area, geographic coordinates, province and urban or rural setting. The two maps show how the distribution of solar installations changed over five years.</p>
+                    <p>The team classified Landsat 8 imagery with a random forest model in Google Earth Engine. They refined the mapped boundaries using morphological operations, night-time light data, contour refinement and visual interpretation. The data are available as Esri Shapefiles.</p>
+                    <h4>Data access</h4>
+                    <a href="https://nnu.geodata.cn/data/datadetails.html?dataguid=80879992372214&amp;docid=7" target="_blank" rel="noopener noreferrer">National Earth System Science Data Center</a>
+                    <a href="https://zenodo.org/records/14292571" target="_blank" rel="noopener noreferrer">Zenodo</a>
+                    <h4>Related publications</h4>
+                    <a href="https://doi.org/10.1038/s41597-024-04356-z" target="_blank" rel="noopener noreferrer">Liu, J., Wang, J. &amp; Li, L. (2024). Vectorized solar photovoltaic installation dataset across China in 2015 and 2020. Scientific Data, 11, 1446.</a>
+                    <a href="https://doi.org/10.3390/rs14246296" target="_blank" rel="noopener noreferrer">Wang, J., Liu, J. &amp; Li, L. (2022). Detecting Photovoltaic Installations in Diverse Landscapes Using Open Multi-Source Remote Sensing Data. Remote Sensing, 14, 6296.</a>
+                </div>
+            </article>
 
-        <p>
-            HuashuTrees is a semantically annotated terrestrial
-            laser scanning (TLS) point cloud dataset covering
-            multiple tree species and acquisition periods.
-            The dataset supports research on tree structural
-            characterization, point cloud semantic segmentation,
-            and multi-temporal vegetation monitoring.
-        </p>
-
-        <p>
-            <strong>Contact:</strong> Prof. Jing Liu
-            (<a href="mailto:jingliugeo@njnu.edu.cn">
-                jingliugeo@njnu.edu.cn
-            </a>)
-        </p>
-
-        <p><strong>Data Download:</strong></p>
-
-        <a class="dataset-link"
-           href="https://www.geodata.cn/main/face_science_detail?typeName=face_science&amp;guid=151323798580567"
-           target="_blank" rel="noopener noreferrer">
-            1. National Earth System Science Data Center
-        </a>
-
-        <br>
-
-        <a class="dataset-link"
-           href="https://zenodo.org/records/19621699"
-           target="_blank" rel="noopener noreferrer">
-            2. Zenodo
-        </a>
-
-    </div>
-
-</article>
-<article class="dataset-card">
-
-
-<div class="dataset-images">
-
-    <img src="images/Datasets/Seasonal Multi-Angular.jpg"
-         alt="Wheat Canopy Reflectance and SIF Dataset"
-         loading="lazy">
-
-</div>
-    <div class="dataset-info">
-
-        <h3>2. Seasonal Multi-Angular Hourly Observations of
-            Spectral Reflectance and Solar-Induced Chlorophyll
-            Fluorescence in a Wheat Canopy (2026)</h3>
-
-        <p>
-            This dataset provides seasonal, multi-angular, and hourly
-            observations of canopy hyperspectral reflectance and
-            solar-induced chlorophyll fluorescence (SIF) in winter wheat together with supplementary
-            measurements of leaf area index (LAI), leaf chlorophyll
-            content (LCC), plant height, and mean leaf inclination angle.
-            The dataset supports multi-angular remote sensing validation,
-            canopy radiative transfer model evaluation, and retrieval
-            of vegetation structural, biochemical, and physiological
-            parameters.
-        </p>
-
-        <p>
-            <strong>Contact:</strong> Prof. Peiqi Yang
-            (<a href="mailto:p.yang@njnu.edu.cn">
-                p.yang@njnu.edu.cn
-            </a>)
-        </p>
-
-        <p><strong>Data Download:</strong></p>
-
-        <a class="dataset-link"
-           href="https://www.nesdc.org.cn/sdo/detail?id=6aeaf02f7e281726cbd2b435&amp;subjectCode=1361&amp;menuId=team"
-           target="_blank" rel="noopener noreferrer">
-            National Ecosystem Science Data Center (NESDC)
-        </a>
-
-        <p><strong>Related Publication:</strong></p>
-
-        <p>
-            Yang, P., Zhang, R., Han, D. et al. (2026).
-            Seasonal Multi-Angular Hourly Observations of Spectral
-            Reflectance and Solar-Induced Chlorophyll Fluorescence
-            in a Wheat Canopy. <em>Scientific Data.</em>
-        </p>
-
-        <a class="dataset-link"
-           href="https://doi.org/10.1038/s41597-026-08012-6"
-           target="_blank" rel="noopener noreferrer">
-            View Publication
-        </a>
-
-    </div>
-
-</article>
-
+            <article class="dataset-card" id="yrd-pv-2025">
+                <div class="dataset-gallery">
+                    <figure>
+                        <a href="images/Datasets/yrd-pv-2025.jpg" target="_blank" rel="noopener">
+                            <img src="images/Datasets/yrd-pv-2025.jpg" alt="The figure compares 2015, 2020 and 2025. Blue marks Shanghai, green Jiangsu, purple Zhejiang and orange Anhui. The download covers 2025." loading="lazy">
+                        </a>
+                        <figcaption>The figure compares 2015, 2020 and 2025. Blue marks Shanghai, green Jiangsu, purple Zhejiang and orange Anhui. The download covers 2025.</figcaption>
+                    </figure>
+                </div>
+                <div class="dataset-info">
+                    <h3>Solar photovoltaic installations in the Yangtze River Delta (2025)</h3>
+                    <p>YRD_PV_2025 maps photovoltaic installations in Shanghai, Jiangsu, Zhejiang and Anhui. Each polygon records the installation’s location, area, perimeter, province or municipality and urban or rural setting. The dataset is available as Esri Shapefiles in the WGS 84 coordinate system.</p>
+                    <p>The team identified candidate sites with a random forest classifier in Google Earth Engine, then used SAM_LoRA on high-resolution satellite imagery to refine individual boundaries. The authors report an overall accuracy above 98%.</p>
+                    <h4>Data access</h4>
+                    <a href="https://zenodo.org/records/20808071" target="_blank" rel="noopener noreferrer">Zenodo</a>
+                </div>
+            </article>
         </section>
     </main>
     <site-footer></site-footer>
